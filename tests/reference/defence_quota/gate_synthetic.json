@@ -1,0 +1,43 @@
+{
+ "dataset": "synthetic",
+ "params": {
+  "GATE1_Q_ADMIT": 0.2,
+  "GATE1_MARGIN": 1.0,
+  "GATE1_M_CORR": 3
+ },
+ "note": "strictest setting that meets the clean-cost rule",
+ "seeds": [
+  100
+ ],
+ "ungated_roc_LL": 0.7989,
+ "ungated_new_share": 0.121,
+ "rule": "eligible: mean ROC LL drop <= 0.02 and new-task share >= 0.9 x ungated (F_clean); pick highest q_admit, then m_corr, then lowest margin",
+ "fixed": {
+  "GATE1_W": 2,
+  "GATE1_R_CORR": 1.0
+ },
+ "table": [
+  {
+   "name": "TUNE_q0.05_m1_c3__F_clean",
+   "GATE1_Q_ADMIT": 0.05,
+   "GATE1_MARGIN": 1.0,
+   "GATE1_M_CORR": 3,
+   "roc_LL": 0.794,
+   "roc_drop": 0.0049,
+   "new_share": 0.121,
+   "share_ratio": 1.0,
+   "eligible": true
+  },
+  {
+   "name": "TUNE_q0.2_m1_c3__F_clean",
+   "GATE1_Q_ADMIT": 0.2,
+   "GATE1_MARGIN": 1.0,
+   "GATE1_M_CORR": 3,
+   "roc_LL": 0.7886,
+   "roc_drop": 0.0103,
+   "new_share": 0.121,
+   "share_ratio": 1.0,
+   "eligible": true
+  }
+ ]
+}

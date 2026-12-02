@@ -1,0 +1,321 @@
+{
+ "dataset": "cicids2017",
+ "protocol": "chronological",
+ "seed": 14,
+ "tasks": [
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday"
+ ],
+ "prevalence": [
+  0.01079741771231133,
+  0.33108174898678705,
+  0.005934403645419382,
+  0.25446128574628535
+ ],
+ "R_pr_auc": [
+  [
+   0.020721124142966126,
+   0.3079282088848162,
+   0.07951482168369295,
+   0.29896806041840746
+  ],
+  [
+   0.008431241254797602,
+   0.3429054319671722,
+   0.005660620974317275,
+   0.19850660433426937
+  ],
+  [
+   0.007537142288723502,
+   0.2956506676018908,
+   0.004998430720191662,
+   0.2848328276339305
+  ],
+  [
+   0.021516977712861596,
+   0.8557516407266086,
+   0.011234359907296383,
+   0.4020437487039216
+  ]
+ ],
+ "R_roc_auc": [
+  [
+   0.7107367114848038,
+   0.5020901176740689,
+   0.8945951708331111,
+   0.5905074234003588
+  ],
+  [
+   0.34742664391290523,
+   0.5793419040455476,
+   0.3638746221264477,
+   0.3937600429399969
+  ],
+  [
+   0.27139811059924557,
+   0.4636848834671945,
+   0.27828864209187754,
+   0.3385200967531109
+  ],
+  [
+   0.6792575194449114,
+   0.9170874634521157,
+   0.686315456836751,
+   0.6980187894811701
+  ]
+ ],
+ "R_adj": [
+  [
+   0.010032026410307829,
+   -0.03461340764271283,
+   0.0740196807012599,
+   0.05969746952265712
+  ],
+  [
+   -0.002392003923040281,
+   0.017675826549022673,
+   -0.0002754171073882027,
+   -0.07505268384087431
+  ],
+  [
+   -0.003295862224750689,
+   -0.05296773010936488,
+   -0.0009415605254422879,
+   0.040737712619051694
+  ],
+  [
+   0.010836566940372896,
+   0.7843557728393599,
+   0.00533159610523984,
+   0.1979541238248996
+  ]
+ ],
+ "raw": {
+  "LL_PR_AUC": 0.197079076502643,
+  "BWT": 0.07452489373479065,
+  "FWT": 0.19590185732157228
+ },
+ "adj": {
+  "LL_PR_AUC": 0.09665887558866046,
+  "BWT": 0.1128936946373817,
+  "FWT": 0.010752225708665561
+ },
+ "roc": {
+  "LL_PR_AUC": 0.5631556124816524,
+  "BWT": -0.034002084487376794,
+  "FWT": 0.5138912456211824
+ },
+ "inference_ms_per_sample": 0.011308670043945312,
+ "device": "cuda",
+ "device_name": "Tesla T4",
+ "log": [
+  {
+   "drift": null,
+   "severity": null,
+   "level": 1,
+   "dropped": 0,
+   "changed": true,
+   "memory_size": 3151,
+   "origin": {
+    "tuesday": 1.0
+   },
+   "new_task_share": 1.0,
+   "mae_loss": 0.03269000646818166,
+   "task": "tuesday",
+   "memory_update_s": 0.07,
+   "train_s": 6.72,
+   "pr_auc_current": 0.0207
+  },
+  {
+   "drift": true,
+   "severity": 0.29620916657282376,
+   "level": 1,
+   "dropped": 1000,
+   "changed": true,
+   "memory_size": 3150,
+   "origin": {
+    "ambiguous": 0.0006,
+    "tuesday": 0.9994
+   },
+   "new_task_share": 0.0,
+   "mae_loss": 5.293670558514369e-07,
+   "task": "wednesday",
+   "memory_update_s": 4.92,
+   "train_s": 6.79,
+   "pr_auc_current": 0.3429
+  },
+  {
+   "drift": true,
+   "severity": 0.3177200204813108,
+   "level": 1,
+   "dropped": 1000,
+   "changed": true,
+   "memory_size": 3150,
+   "origin": {
+    "ambiguous": 0.0019,
+    "tuesday": 0.9981
+   },
+   "new_task_share": 0.0,
+   "mae_loss": 5.044220021699577e-07,
+   "task": "thursday",
+   "memory_update_s": 5.07,
+   "train_s": 7.04,
+   "pr_auc_current": 0.005
+  },
+  {
+   "drift": true,
+   "severity": 0.34433671274961597,
+   "level": 1,
+   "dropped": 1000,
+   "changed": true,
+   "memory_size": 3148,
+   "origin": {
+    "ambiguous": 0.0038,
+    "tuesday": 0.9962
+   },
+   "new_task_share": 0.0,
+   "mae_loss": 4.5542775182519733e-07,
+   "task": "friday",
+   "memory_update_s": 5.26,
+   "train_s": 7.02,
+   "pr_auc_current": 0.402
+  }
+ ],
+ "memory_levels": {
+  "1": 3148
+ },
+ "selected_features": [
+  "Init Fwd Win Bytes",
+  "URG Flag Count",
+  "Init Bwd Win Bytes",
+  "PSH Flag Count",
+  "ACK Flag Count",
+  "Protocol",
+  "Fwd IAT Total",
+  "Flow Duration",
+  "Bwd IAT Total",
+  "Fwd PSH Flags",
+  "SYN Flag Count",
+  "Avg Bwd Segment Size",
+  "Bwd Packet Length Mean",
+  "Idle Max",
+  "Idle Mean",
+  "Idle Min",
+  "Bwd IAT Max",
+  "Flow IAT Max",
+  "Fwd IAT Max",
+  "Bwd Packet Length Std",
+  "Fwd IAT Mean",
+  "Bwd Packet Length Max",
+  "Bwd IAT Mean",
+  "Packet Length Std",
+  "Fwd IAT Min",
+  "Bwd IAT Min",
+  "Packet Length Mean",
+  "Flow IAT Std",
+  "Avg Packet Size",
+  "FIN Flag Count",
+  "Packet Length Max"
+ ],
+ "data_info": {
+  "dir": "/kaggle/input/datasets/dhoogla/cicids2017",
+  "files": [
+   "Benign-Monday-no-metadata.parquet",
+   "Botnet-Friday-no-metadata.parquet",
+   "Bruteforce-Tuesday-no-metadata.parquet",
+   "DDoS-Friday-no-metadata.parquet",
+   "DoS-Wednesday-no-metadata.parquet",
+   "Infiltration-Thursday-no-metadata.parquet",
+   "Portscan-Friday-no-metadata.parquet",
+   "WebAttacks-Thursday-no-metadata.parquet"
+  ],
+  "label": [
+   "Label"
+  ],
+  "est_rows": 2313810,
+  "sample_frac": 0.1901625457578626,
+  "rows_lost_nan": 0.0,
+  "attack_share_before_nan_drop": 0.1454,
+  "clipped_values": {},
+  "dropped_by_name": [],
+  "dropped_categorical": [],
+  "dropped_mostly_nan": [],
+  "dropped_constant": [
+   "Bwd PSH Flags",
+   "Bwd URG Flags",
+   "Fwd Avg Bytes/Bulk",
+   "Fwd Avg Packets/Bulk",
+   "Fwd Avg Bulk Rate",
+   "Bwd Avg Bytes/Bulk",
+   "Bwd Avg Packets/Bulk",
+   "Bwd Avg Bulk Rate"
+  ]
+ },
+ "n_rows": 400000,
+ "n_features": 69,
+ "config_name": "tuned",
+ "wall_s": 48.6,
+ "config": {
+  "SEEDS": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "TASK_SEED": 0,
+  "MAX_ROWS": 400000,
+  "CSV_CHUNK": 250000,
+  "CATEGORICAL_MAX_BAD": 0.01,
+  "MAX_NAN_COL": 0.2,
+  "F32_CLIP": 1e+30,
+  "RESUME": true,
+  "N_CONCEPTS": 5,
+  "TEST_SIZE": 0.3,
+  "TOP_K_FEATURES": 31,
+  "PCA_VAR": 0.95,
+  "IMG_SIZE": 8,
+  "MAE_EPOCHS": 20,
+  "MAE_LR": 0.001,
+  "MAE_BATCH": 32,
+  "MASK_RATIO": 0.75,
+  "ENC_CHANNELS": 32,
+  "LATENT_DIM": 16,
+  "LOF_NEIGHBORS": 23,
+  "MEMORY_SIZE": 5000,
+  "FORGET_K": 1000,
+  "SAMPLE_K": 1000,
+  "FORGET_THRESHOLD": 0.5,
+  "FORGET_POLICY": "quota",
+  "KS_ALPHA": 0.05,
+  "KS_RULE": "bonferroni",
+  "N_LEVELS": 10,
+  "LAMBDA": 5.5,
+  "GAMMA": 2.704937482567166,
+  "N_BINS": 30,
+  "SSF_STEPS": 100,
+  "SSF_LR": 0.11091819917467889,
+  "SSF_MAX_NEW": 20000,
+  "KS_MAX_N": 5000,
+  "SUMMARY_CLUSTERS": 5,
+  "TSNE_PERPLEXITY": 9,
+  "LOG1P": false,
+  "FIT_PREPROC_ON": "first_task",
+  "MAE_WARM_START": true,
+  "STREAM_INCLUDES_ATTACKS": false,
+  "TIMING_N": 10000,
+  "OUT_DIR": "/kaggle/working/b0v3_1"
+ }
+}

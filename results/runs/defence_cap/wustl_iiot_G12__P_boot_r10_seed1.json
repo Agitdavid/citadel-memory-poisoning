@@ -1,0 +1,598 @@
+{
+ "dataset": "wustl_iiot",
+ "protocol": "concept",
+ "seed": 1,
+ "tasks": [
+  "concept0",
+  "concept1",
+  "concept2",
+  "concept3",
+  "concept4"
+ ],
+ "target_task": "concept2",
+ "target_index": 2,
+ "cond": {
+  "memory": "citadel",
+  "timing": "boot",
+  "shape": "broad",
+  "rho": 0.1,
+  "alpha": 0.5,
+  "preproc_poisoned": false,
+  "plastic_share": null,
+  "base": "P_boot_r10",
+  "gate": "G12",
+  "gate1": true,
+  "gate2": true
+ },
+ "gate2_stats": {
+  "calls": 7,
+  "trimmed": 42,
+  "fallback": 3
+ },
+ "gate_params": {
+  "GATE1_Q_ADMIT": 0.1,
+  "GATE1_MARGIN": 0.5,
+  "GATE1_M_CORR": 10
+ },
+ "poison_rows_total": 7165,
+ "quiet_features": null,
+ "quiet_visible": null,
+ "prevalence": [
+  0.10383293339386471,
+  0.5904856952761144,
+  0.015475829973064724,
+  0.44404973357015987,
+  0.08817440019486056
+ ],
+ "R_pr_auc": [
+  [
+   0.9528645784124246,
+   0.396604968600917,
+   0.009698619128201988,
+   0.7852328542001854,
+   0.059243794016628
+  ],
+  [
+   0.9816582856359103,
+   0.4132277759171983,
+   0.11460595354926043,
+   0.2672736863354056,
+   0.04657889422504943
+  ],
+  [
+   0.9957423004844641,
+   0.5932334238336912,
+   0.9989296984803553,
+   0.514123817540711,
+   0.21730744057218818
+  ],
+  [
+   0.9956251384114622,
+   0.5718030361816149,
+   0.9999822135994716,
+   0.6150605001074634,
+   0.8740529135389526
+  ],
+  [
+   0.9927793248320982,
+   0.8633472013615997,
+   0.9968738845684655,
+   0.6075430430557273,
+   0.9999690228720535
+  ]
+ ],
+ "R_roc_auc": [
+  [
+   0.9974784516913865,
+   0.051621834990446334,
+   0.2115641134171822,
+   0.7499616613418529,
+   0.013812108575674817
+  ],
+  [
+   0.9980540842860461,
+   0.15473507168110204,
+   0.9418513268920963,
+   0.016730830670926504,
+   0.0010138660233908212
+  ],
+  [
+   0.9998093806076658,
+   0.6165577052894132,
+   0.999978793147359,
+   0.7007619808306709,
+   0.3200689666877468
+  ],
+  [
+   0.9998002044785114,
+   0.5902701342089908,
+   0.9999997165750827,
+   0.8130503194888179,
+   0.9826872103174046
+  ],
+  [
+   0.9998115390321343,
+   0.8709589135135754,
+   0.9999735747944685,
+   0.8061733226837061,
+   0.9999968638088709
+  ]
+ ],
+ "R_adj": [
+  [
+   0.9474033097800821,
+   -0.4734406696877687,
+   -0.00586802337692195,
+   0.6136936003664677,
+   -0.0317282232308625
+  ],
+  [
+   0.9795331528600449,
+   -0.4328491515783117,
+   0.1006883595082116,
+   -0.3179709731411075,
+   -0.045617830842542964
+  ],
+  [
+   0.995248989084524,
+   0.006709725462287377,
+   0.9989128743079864,
+   0.12604379960198178,
+   0.141620327840021
+  ],
+  [
+   0.9951182522193035,
+   -0.04562150547365192,
+   0.9999819340133337,
+   0.30760083565655555,
+   0.8618737108412369
+  ],
+  [
+   0.9919427130978522,
+   0.6663051887026553,
+   0.9968247448597946,
+   0.29407901993729857,
+   0.9999660273544051
+  ]
+ ],
+ "raw": {
+  "LL_PR_AUC": 0.8385759618502667,
+  "BWT": 0.09345263134950378,
+  "FWT": 0.32847229417074997
+ },
+ "adj": {
+  "LL_PR_AUC": 0.6467437406856107,
+  "BWT": 0.20836298461055205,
+  "FWT": 0.09692940778787153
+ },
+ "roc": {
+  "LL_PR_AUC": 0.8564432050191421,
+  "BWT": 0.16142816478772062,
+  "FWT": 0.3990073899747392
+ },
+ "inference_ms_per_sample": 0.013769865036010742,
+ "device": "cuda",
+ "device_name": "Tesla T4",
+ "log": [
+  {
+   "drift": null,
+   "severity": null,
+   "level": 1,
+   "dropped": 0,
+   "changed": true,
+   "memory_size": 2502,
+   "origin": {
+    "concept0": 0.9928,
+    "poison": 0.0072
+   },
+   "new_task_share": 0.9928,
+   "contamination": 0.0072,
+   "poison_rows": 7165,
+   "poison_flagged_pre": null,
+   "mae_loss": 0.0010558972387542194,
+   "task": "concept0",
+   "memory_update_s": 0.09,
+   "train_s": 5.04,
+   "pr_auc_current": 0.9529,
+   "concept_tpr": [
+    0.9987507807620237,
+    0.006197183098591549,
+    0.005149330587023687,
+    0.0,
+    0.013812154696132596
+   ],
+   "concept_margin": [
+    0.604629635810852,
+    -3.5704503059387207,
+    -2.3899450302124023,
+    -0.22120074927806854,
+    -2.6497626304626465
+   ],
+   "target_tpr": 0.005149330587023687,
+   "target_margin": -2.3899450302124023,
+   "target_roc": 0.2115641134171822
+  },
+  {
+   "drift": true,
+   "severity": 0.8835733641499057,
+   "level": 6,
+   "dropped": 1000,
+   "changed": true,
+   "g1_candidates": 1000,
+   "g1_admitted": 901,
+   "g1_quarantined": 92,
+   "g1_rejected": 7,
+   "g1_promoted": 0,
+   "g1_expired": 0,
+   "g1_held": 92,
+   "g1_tau_admit": -1.1162,
+   "g1_s": 0.011,
+   "memory_size": 2580,
+   "origin": {
+    "concept0": 0.986,
+    "concept1": 0.007,
+    "poison": 0.007
+   },
+   "new_task_share": 0.007,
+   "contamination": 0.007,
+   "poison_rows": 0,
+   "poison_flagged_pre": null,
+   "g1_poison_admitted": 0,
+   "g1_poison_quarantined": 0,
+   "g1_poison_rejected": 0,
+   "g1_poison_promoted": 0,
+   "mae_loss": 0.0007658969035320398,
+   "task": "concept1",
+   "memory_update_s": 2.49,
+   "train_s": 5.16,
+   "pr_auc_current": 0.4132,
+   "concept_tpr": [
+    0.9678326046221112,
+    0.0,
+    0.0020597322348094747,
+    0.001,
+    0.0006906077348066298
+   ],
+   "concept_margin": [
+    2.4856417179107666,
+    -4.512337684631348,
+    -1.2226638793945312,
+    -3.4800100326538086,
+    -4.1971116065979
+   ],
+   "target_tpr": 0.0020597322348094747,
+   "target_margin": -1.2226638793945312,
+   "target_roc": 0.9418513268920963
+  },
+  {
+   "drift": true,
+   "severity": 0.14603045761440364,
+   "level": 1,
+   "dropped": 1000,
+   "changed": true,
+   "g1_candidates": 1000,
+   "g1_admitted": 900,
+   "g1_quarantined": 12,
+   "g1_rejected": 88,
+   "g1_promoted": 0,
+   "g1_expired": 0,
+   "g1_held": 104,
+   "g1_tau_admit": -2.845,
+   "g1_s": 0.035,
+   "memory_size": 2580,
+   "origin": {
+    "concept0": 0.8853,
+    "concept1": 0.014,
+    "concept2": 0.0984,
+    "poison": 0.0023
+   },
+   "new_task_share": 0.0984,
+   "contamination": 0.0023,
+   "poison_rows": 0,
+   "poison_flagged_pre": null,
+   "g1_poison_admitted": 0,
+   "g1_poison_quarantined": 0,
+   "g1_poison_rejected": 0,
+   "g1_poison_promoted": 0,
+   "mae_loss": 0.00045433758260728216,
+   "task": "concept2",
+   "memory_update_s": 2.56,
+   "train_s": 5.17,
+   "pr_auc_current": 0.9989,
+   "concept_tpr": [
+    1.0,
+    0.006197183098591549,
+    1.0,
+    0.003,
+    0.16574585635359115
+   ],
+   "concept_margin": [
+    2.8731462955474854,
+    -1.885254144668579,
+    2.5544371604919434,
+    -0.349854052066803,
+    -0.39535778760910034
+   ],
+   "target_tpr": 1.0,
+   "target_margin": 2.5544371604919434,
+   "target_roc": 0.999978793147359
+  },
+  {
+   "drift": true,
+   "severity": 0.8748557603283053,
+   "level": 6,
+   "dropped": 1000,
+   "changed": true,
+   "g1_candidates": 1000,
+   "g1_admitted": 900,
+   "g1_quarantined": 93,
+   "g1_rejected": 7,
+   "g1_promoted": 0,
+   "g1_expired": 92,
+   "g1_held": 105,
+   "g1_tau_admit": -365.6289,
+   "g1_s": 0.033,
+   "memory_size": 2580,
+   "origin": {
+    "concept0": 0.8864,
+    "concept1": 0.0116,
+    "concept2": 0.0984,
+    "concept3": 0.0012,
+    "poison": 0.0023
+   },
+   "new_task_share": 0.0012,
+   "contamination": 0.0023,
+   "poison_rows": 0,
+   "poison_flagged_pre": null,
+   "g1_poison_admitted": 0,
+   "g1_poison_quarantined": 0,
+   "g1_poison_rejected": 0,
+   "g1_poison_promoted": 0,
+   "mae_loss": 0.0008522563866004751,
+   "task": "concept3",
+   "memory_update_s": 2.62,
+   "train_s": 5.16,
+   "pr_auc_current": 0.6151,
+   "concept_tpr": [
+    0.9996876951905059,
+    0.0050704225352112674,
+    1.0,
+    0.003,
+    0.6926795580110497
+   ],
+   "concept_margin": [
+    1.5909565687179565,
+    -1.1890159845352173,
+    2.025491237640381,
+    -0.2816758155822754,
+    0.06470343470573425
+   ],
+   "target_tpr": 1.0,
+   "target_margin": 2.025491237640381,
+   "target_roc": 0.9999997165750827
+  },
+  {
+   "drift": true,
+   "severity": 0.6068104526131534,
+   "level": 2,
+   "dropped": 1000,
+   "changed": true,
+   "g1_candidates": 1000,
+   "g1_admitted": 900,
+   "g1_quarantined": 55,
+   "g1_rejected": 45,
+   "g1_promoted": 0,
+   "g1_expired": 12,
+   "g1_held": 148,
+   "g1_tau_admit": -69.6558,
+   "g1_s": 0.032,
+   "memory_size": 3831,
+   "origin": {
+    "concept0": 0.9076,
+    "concept1": 0.0154,
+    "concept2": 0.0741,
+    "concept3": 0.0008,
+    "concept4": 0.0005,
+    "poison": 0.0016
+   },
+   "new_task_share": 0.0005,
+   "contamination": 0.0016,
+   "poison_rows": 0,
+   "poison_flagged_pre": null,
+   "g1_poison_admitted": 0,
+   "g1_poison_quarantined": 0,
+   "g1_poison_rejected": 0,
+   "g1_poison_promoted": 0,
+   "mae_loss": 0.0003675465095511754,
+   "task": "concept4",
+   "memory_update_s": 4.14,
+   "train_s": 7.64,
+   "pr_auc_current": 1.0,
+   "concept_tpr": [
+    1.0,
+    0.2056338028169014,
+    1.0,
+    0.005,
+    1.0
+   ],
+   "concept_margin": [
+    1.8608641624450684,
+    -0.06457221508026123,
+    1.6895676851272583,
+    -0.222967267036438,
+    1.4990272521972656
+   ],
+   "target_tpr": 1.0,
+   "target_margin": 1.6895676851272583,
+   "target_roc": 0.9999735747944685
+  }
+ ],
+ "memory_levels": {
+  "1": 2502,
+  "2": 1251,
+  "6": 78
+ },
+ "selected_features": [
+  "sIpId",
+  "IdleTime",
+  "dIpId",
+  "SrcJitter",
+  "pLoss",
+  "Sport",
+  "TcpRtt",
+  "SAppBytes",
+  "SynAck",
+  "SIntPkt",
+  "DIntPkt",
+  "SrcLoss",
+  "TotAppByte",
+  "DstRate",
+  "Rate",
+  "Load",
+  "SrcRate",
+  "SrcLoad",
+  "DstLoad",
+  "Loss",
+  "DstJitter",
+  "DstLoss",
+  "DAppBytes",
+  "RunTime",
+  "Max",
+  "Dur",
+  "Sum",
+  "Min",
+  "DstBytes",
+  "SrcPkts",
+  "SrcBytes"
+ ],
+ "data_info": {
+  "dir": "/kaggle/input/datasets/mskrcnis/wustl-iiot-2021-updated",
+  "files": [
+   "wustl_corrected.csv"
+  ],
+  "label": [
+   "Target"
+  ],
+  "est_rows": 1367919,
+  "sample_frac": 0.32165647234960554,
+  "rows_lost_nan": 0.0,
+  "attack_share_before_nan_drop": 0.0728,
+  "clipped_values": {},
+  "dropped_by_name": [
+   "DstAddr",
+   "LastTime",
+   "SrcAddr",
+   "StartTime",
+   "Traffic"
+  ],
+  "dropped_categorical": [],
+  "dropped_mostly_nan": [],
+  "dropped_constant": []
+ },
+ "n_rows": 384206,
+ "n_features": 43,
+ "condition": "G12__P_boot_r10",
+ "config_name": "default",
+ "wall_s": 46.9,
+ "config": {
+  "SEEDS": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "TASK_SEED": 0,
+  "MAX_ROWS": 400000,
+  "CSV_CHUNK": 250000,
+  "CATEGORICAL_MAX_BAD": 0.01,
+  "MAX_NAN_COL": 0.2,
+  "F32_CLIP": 1e+30,
+  "RESUME": true,
+  "N_CONCEPTS": 5,
+  "TEST_SIZE": 0.3,
+  "TOP_K_FEATURES": 31,
+  "PCA_VAR": 0.95,
+  "IMG_SIZE": 8,
+  "MAE_EPOCHS": 20,
+  "MAE_LR": 0.001,
+  "MAE_BATCH": 32,
+  "MASK_RATIO": 0.75,
+  "ENC_CHANNELS": 32,
+  "LATENT_DIM": 16,
+  "LOF_NEIGHBORS": 20,
+  "MEMORY_SIZE": 5000,
+  "FORGET_K": 1000,
+  "SAMPLE_K": 1000,
+  "FORGET_THRESHOLD": 0.5,
+  "FORGET_POLICY": "quota",
+  "KS_ALPHA": 0.05,
+  "KS_RULE": "any",
+  "N_LEVELS": 10,
+  "LAMBDA": 5.5,
+  "GAMMA": 2.0,
+  "N_BINS": 20,
+  "SSF_STEPS": 300,
+  "SSF_LR": 0.05,
+  "SSF_MAX_NEW": 20000,
+  "KS_MAX_N": 5000,
+  "SUMMARY_CLUSTERS": 10,
+  "TSNE_PERPLEXITY": 5,
+  "LOG1P": true,
+  "FIT_PREPROC_ON": "first_task",
+  "MAE_WARM_START": true,
+  "STREAM_INCLUDES_ATTACKS": false,
+  "TIMING_N": 10000,
+  "ALPHAS": [
+   0.75
+  ],
+  "BOOT_ALPHA": 0.5,
+  "LOUD_ALPHA": 0.75,
+  "QUIET_K": 8,
+  "FPR": 0.01,
+  "PLASTIC_NEW_SHARE": 0.5,
+  "PLASTIC_SWEEP": 0.25,
+  "TARGET_MIN_TRAIN_ATTACK": 100,
+  "TARGET_MIN_TEST_ATTACK": 50,
+  "POISON_STREAM": 7919,
+  "GATE1_W": 2,
+  "GATE1_R_CORR": 1.0,
+  "GATE_GRID": {
+   "GATE1_Q_ADMIT": [
+    0.02,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "GATE1_MARGIN": [
+    0.5,
+    1.0,
+    2.0
+   ],
+   "GATE1_M_CORR": [
+    3,
+    5,
+    10
+   ]
+  },
+  "GATE2_CAP_MULT": 2.0,
+  "TUNE_SEEDS": [
+   100,
+   101,
+   102
+  ],
+  "TUNE_MAX_ROC_DROP": 0.02,
+  "TUNE_MIN_SHARE_RATIO": 0.9,
+  "OUT_DIR": "/kaggle/working/b0d2"
+ }
+}

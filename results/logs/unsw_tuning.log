@@ -1,0 +1,338 @@
+7.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.8s 3 0.00s - to python to disable frozen modules.
+7.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 7 0.00s - to python to disable frozen modules.
+8.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+24.5s 9 Python 3.13.15 | numpy 2.1.3 | pandas 2.3.3 | torch 2.11.0+cu128 | optuna 5.0.0
+24.5s 10 CUDA available: True | Tesla T4
+24.5s 11 RAM: {'MemTotal': '32869452 kB', 'MemAvailable': '31123580 kB'}
+24.5s 12 CPU cores: 4
+25.0s 13 Imported 0 file(s) from previous outputs
+25.0s 14 Device: cuda
+25.0s 15 {
+25.0s 16 "CONFIG": {
+25.0s 17 "DATASET": "unsw_nb15",
+25.0s 18 "DATA_DIRS": {
+25.0s 19 "unsw_nb15": "/kaggle/input/datasets/dhoogla/unswnb15"
+25.0s 20 },
+25.0s 21 "TASK_SEED": 0,
+25.0s 22 "MAX_ROWS": 400000,
+25.0s 23 "CSV_CHUNK": 250000,
+25.0s 24 "CATEGORICAL_MAX_BAD": 0.01,
+25.0s 25 "N_CONCEPTS": 5,
+25.0s 26 "TEST_SIZE": 0.3,
+25.0s 27 "TOP_K_FEATURES": 31,
+25.0s 28 "PCA_VAR": 0.95,
+25.0s 29 "IMG_SIZE": 8,
+25.0s 30 "MAE_EPOCHS": 20,
+25.0s 31 "MAE_LR": 0.001,
+25.0s 32 "MAE_BATCH": 32,
+25.0s 33 "MASK_RATIO": 0.75,
+25.0s 34 "ENC_CHANNELS": 32,
+25.0s 35 "LATENT_DIM": 16,
+25.0s 36 "LOF_NEIGHBORS": 20,
+25.0s 37 "MEMORY_SIZE": 5000,
+25.0s 38 "FORGET_K": 1000,
+25.0s 39 "SAMPLE_K": 1000,
+25.0s 40 "FORGET_THRESHOLD": 0.5,
+25.0s 41 "FORGET_POLICY": "quota",
+25.0s 42 "KS_ALPHA": 0.05,
+25.0s 43 "KS_RULE": "any",
+25.0s 44 "N_LEVELS": 10,
+25.0s 45 "LAMBDA": 5.5,
+25.0s 46 "GAMMA": 2.0,
+25.0s 47 "N_BINS": 20,
+25.0s 48 "SSF_STEPS": 300,
+25.0s 49 "SSF_LR": 0.05,
+25.0s 50 "SSF_MAX_NEW": 20000,
+25.0s 51 "KS_MAX_N": 5000,
+25.0s 52 "SUMMARY_CLUSTERS": 10,
+25.0s 53 "TSNE_PERPLEXITY": 5,
+25.0s 54 "LOG1P": true,
+25.0s 55 "FIT_PREPROC_ON": "all_benign_train",
+25.0s 56 "MAE_WARM_START": true,
+25.0s 57 "STREAM_INCLUDES_ATTACKS": false,
+25.0s 58 "TIMING_N": 10000,
+25.0s 59 "OUT_DIR": "/kaggle/working/hpt"
+25.0s 60 },
+25.0s 61 "HPT": {
+25.0s 62 "TUNE_SEEDS": [
+25.0s 63 100,
+25.0s 64 101
+25.0s 65 ],
+25.0s 66 "EVAL_SEEDS": [
+25.0s 67 0,
+25.0s 68 1,
+25.0s 69 2,
+25.0s 70 3,
+25.0s 71 4
+25.0s 72 ],
+25.0s 73 "N_TRIALS_STAGE1": 40,
+25.0s 74 "N_TRIALS_STAGE2": 60,
+25.0s 75 "STAGE1_BUDGET_H": 3.5,
+25.0s 76 "STAGE2_BUDGET_H": 5.5,
+25.0s 77 "VAL_FRAC": 0.2,
+25.0s 78 "SAMPLER_SEED": 0,
+25.0s 79 "PRUNER_STARTUP": 8,
+25.0s 80 "PRUNER_WARMUP": 5
+25.0s 81 }
+25.0s 82 }
+27.1s 83 22:32:57 Using 2 file(s) matching ('*set.parquet',) under /kaggle/input/datasets/dhoogla/unswnb15
+27.9s 84 22:32:58 unsw_nb15: ~257,673 rows in 2 file(s); sampling fraction 1.0000
+28.8s 85 22:32:59 UNSW_NB15_testing-set.parquet: 82,332 rows -> kept 82,332 (attack share 0.551)
+29.9s 86 22:33:00 UNSW_NB15_training-set.parquet: 175,341 rows -> kept 175,341 (attack share 0.681)
+30.2s 87 22:33:01 unsw_nb15: dropped by name ['attack_cat', 'proto', 'service', 'state']; categorical []; >50% NaN []; constant []; 0.0% rows lost to NaN/inf
+30.2s 88 22:33:01 Loaded 257,673 rows x 31 features, attack share 0.639 (3s)
+30.7s 89 task  fit_n  val_n  test_n  fit_attack_share  val_attack_share  test_attack_share
+30.7s 90 concept0  40662  10166   21784             0.526             0.526              0.526
+30.7s 91 concept1  46054  11513   24672             0.699             0.699              0.699
+30.7s 92 concept2  14115   3529    7562             0.642             0.642              0.642
+30.7s 93 concept3  30543   7636   16362             0.933             0.933              0.933
+30.7s 94 concept4  12922   3230    6923             0.084             0.084              0.084
+30.7s 95 
+30.7s 96 Note: 31 features <= TOP_K_FEATURES=31, so PCA feature selection keeps every feature (finding R7). TOP_K_FEATURES and PCA_VAR are therefore not tuned.
+31.1s 97 stage              param                                 space          default
+31.1s 98 1              GAMMA                    (1.05, 3.0, False)              2.0
+31.1s 99 1             N_BINS                   ([10, 20, 30, 50],)               20
+31.1s 100 1      FORGET_POLICY             (['quota', 'threshold'],)            quota
+31.1s 101 1            KS_RULE              (['any', 'bonferroni'],)              any
+31.1s 102 1              LOG1P                      ([True, False],)             True
+31.1s 103 1     FIT_PREPROC_ON (['all_benign_train', 'first_task'],) all_benign_train
+31.1s 104 1      LOF_NEIGHBORS                        (5, 100, True)               20
+31.1s 105 1          SSF_STEPS                    ([100, 300, 600],)              300
+31.1s 106 1             SSF_LR                     (0.01, 0.2, True)             0.05
+31.1s 107 1   SUMMARY_CLUSTERS                    ([5, 10, 20, 50],)               10
+31.1s 108 1    TSNE_PERPLEXITY                        (2, 15, False)                5
+31.1s 109 1     MAE_WARM_START                      ([True, False],)             True
+31.1s 110 2             LAMBDA                    (1.0, 10.0, False)              5.5
+31.1s 111 2        MEMORY_SIZE                ([2500, 5000, 10000],)             5000
+31.1s 112 2 FORGET_SAMPLE_FRAC                    ([0.1, 0.2, 0.3],)    0.2 of memory
+31.1s 113 2           KS_ALPHA                       ([0.01, 0.05],)             0.05
+31.1s 114 2         MAE_EPOCHS                       ([10, 20, 40],)               20
+31.1s 115 2             MAE_LR                 (0.0001, 0.003, True)            0.001
+31.1s 116 2          MAE_BATCH                     ([32, 128, 256],)               32
+31.1s 117 2         MASK_RATIO                     (0.5, 0.9, False)             0.75
+31.1s 118 2       ENC_CHANNELS                       ([16, 32, 64],)               32
+31.1s 119 2         LATENT_DIM                        ([8, 16, 32],)               16
+33.1s 120 22:33:03 [stage1] 0 trial(s) already finished; running up to 40 more
+151.1s 121 22:35:01 [stage1] trial 0 COMPLETE value=0.26639662834972966 wall=117.9s best=0.26639662834972966
+270.4s 122 22:37:01 [stage1] trial 1 COMPLETE value=0.23024384520282917 wall=119.1s best=0.26639662834972966
+381.8s 123 22:38:52 [stage1] trial 2 COMPLETE value=0.2634513158158047 wall=111.2s best=0.26639662834972966
+505.5s 124 22:40:56 [stage1] trial 3 COMPLETE value=0.1938821143312251 wall=123.6s best=0.26639662834972966
+562.9s 125 22:41:53 [stage1] trial 4 COMPLETE value=0.00976648176778203 wall=57.2s best=0.26639662834972966
+694.3s 126 22:44:05 [stage1] trial 5 COMPLETE value=-0.13597862718987314 wall=131.3s best=0.26639662834972966
+810.2s 127 22:46:01 [stage1] trial 6 COMPLETE value=0.44160765433067617 wall=115.7s best=0.44160765433067617
+881.6s 128 22:47:12 [stage1] trial 7 COMPLETE value=0.28811830335293187 wall=71.3s best=0.44160765433067617
+967.7s 129 22:48:38 [stage1] trial 8 COMPLETE value=0.19661873358690352 wall=85.9s best=0.44160765433067617
+1064.5s 130 22:50:15 [stage1] trial 9 COMPLETE value=0.39771567820121445 wall=96.7s best=0.44160765433067617
+1173.1s 131 22:52:03 [stage1] trial 10 COMPLETE value=0.32894692103562906 wall=108.5s best=0.44160765433067617
+1303.1s 132 22:54:13 [stage1] trial 11 COMPLETE value=0.5006766760477797 wall=129.8s best=0.5006766760477797
+1419.5s 133 22:56:10 [stage1] trial 12 COMPLETE value=0.4462702342558087 wall=116.3s best=0.5006766760477797
+1546.8s 134 22:58:17 [stage1] trial 13 COMPLETE value=0.3949717206531195 wall=127.2s best=0.5006766760477797
+1672.1s 135 23:00:22 [stage1] trial 14 COMPLETE value=0.465185421818875 wall=125.1s best=0.5006766760477797
+1743.6s 136 23:01:34 [stage1] trial 15 PRUNED value=0.34691569397116534 wall=-s best=0.5006766760477797
+1856.2s 137 23:03:27 [stage1] trial 16 COMPLETE value=0.2904444318176699 wall=112.5s best=0.5006766760477797
+1973.8s 138 23:05:24 [stage1] trial 17 COMPLETE value=0.4093527225863217 wall=117.4s best=0.5006766760477797
+2092.1s 139 23:07:22 [stage1] trial 18 COMPLETE value=0.4528092659000089 wall=118.1s best=0.5006766760477797
+2164.4s 140 23:08:35 [stage1] trial 19 PRUNED value=0.21710900884949277 wall=-s best=0.5006766760477797
+2237.0s 141 23:09:47 [stage1] trial 20 PRUNED value=0.0963181232978169 wall=-s best=0.5006766760477797
+2350.9s 142 23:11:41 [stage1] trial 21 COMPLETE value=0.28879524765376346 wall=113.7s best=0.5006766760477797
+2465.3s 143 23:13:36 [stage1] trial 22 COMPLETE value=0.5399231902630365 wall=114.3s best=0.5399231902630365
+2584.8s 144 23:15:35 [stage1] trial 23 COMPLETE value=0.31738695413286333 wall=119.4s best=0.5399231902630365
+2707.4s 145 23:17:38 [stage1] trial 24 COMPLETE value=0.3286721632069466 wall=122.4s best=0.5399231902630365
+2842.7s 146 23:19:53 [stage1] trial 25 COMPLETE value=0.4004087096314769 wall=135.1s best=0.5399231902630365
+2916.7s 147 23:21:07 [stage1] trial 26 PRUNED value=-0.022041394014162156 wall=-s best=0.5399231902630365
+3028.6s 148 23:22:59 [stage1] trial 27 COMPLETE value=0.39269296605724846 wall=111.7s best=0.5399231902630365
+3150.9s 149 23:25:01 [stage1] trial 28 COMPLETE value=0.5085773643501089 wall=122.2s best=0.5399231902630365
+3264.4s 150 23:26:55 [stage1] trial 29 COMPLETE value=0.4381145603853238 wall=113.4s best=0.5399231902630365
+3381.2s 151 23:28:52 [stage1] trial 30 COMPLETE value=0.5145225522011025 wall=116.6s best=0.5399231902630365
+3450.6s 152 23:30:01 [stage1] trial 31 PRUNED value=0.730036259523339 wall=-s best=0.5399231902630365
+3573.0s 153 23:32:03 [stage1] trial 32 COMPLETE value=0.4605012156331113 wall=122.2s best=0.5399231902630365
+3707.1s 154 23:34:17 [stage1] trial 33 COMPLETE value=0.17465335343322613 wall=134.0s best=0.5399231902630365
+3768.4s 155 23:35:19 [stage1] trial 34 PRUNED value=0.7208437131792503 wall=-s best=0.5399231902630365
+3891.9s 156 23:37:22 [stage1] trial 35 COMPLETE value=0.2956337555869822 wall=123.3s best=0.5399231902630365
+3998.2s 157 23:39:09 [stage1] trial 36 COMPLETE value=0.38763194574585186 wall=106.1s best=0.5399231902630365
+4109.4s 158 23:41:00 [stage1] trial 37 COMPLETE value=0.4804401872634926 wall=111.1s best=0.5399231902630365
+4178.4s 159 23:42:09 [stage1] trial 38 PRUNED value=0.8060619726470635 wall=-s best=0.5399231902630365
+4303.5s 160 23:44:14 [stage1] trial 39 COMPLETE value=0.3366552887582576 wall=124.9s best=0.5399231902630365
+4303.5s 161 23:44:14 [stage1] best value 0.5399 (trial 22): {'GAMMA': 2.704937482567166, 'N_BINS': 30, 'FORGET_POLICY': 'quota', 'KS_RULE': 'bonferroni', 'LOG1P': False, 'FIT_PREPROC_ON': 'first_task', 'LOF_NEIGHBORS': 23, 'SSF_STEPS': 100, 'SSF_LR': 0.11091819917467889, 'SUMMARY_CLUSTERS': 5, 'TSNE_PERPLEXITY': 9, 'MAE_WARM_START': True}
+4303.6s 162 23:44:14 [stage2] 0 trial(s) already finished; running up to 60 more
+4415.8s 163 23:46:06 [stage2] trial 0 COMPLETE value=0.5399231902630365 wall=112.1s best=0.5399231902630365
+4482.4s 164 23:47:13 [stage2] trial 1 COMPLETE value=0.31078857237156166 wall=66.5s best=0.5399231902630365
+4526.9s 165 23:47:57 [stage2] trial 2 COMPLETE value=0.25096447102688624 wall=44.4s best=0.5399231902630365
+4689.5s 166 23:50:40 [stage2] trial 3 COMPLETE value=0.21827337875819078 wall=162.4s best=0.5399231902630365
+4778.9s 167 23:52:09 [stage2] trial 4 COMPLETE value=0.3390165958097469 wall=89.3s best=0.5399231902630365
+4818.3s 168 23:52:49 [stage2] trial 5 COMPLETE value=0.2611257295292435 wall=39.3s best=0.5399231902630365
+4894.8s 169 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+4894.8s 170 res = hypotest_fun_out(*samples, **kwds)
+4894.8s 171 
+4894.8s 172 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+4894.8s 173 res = hypotest_fun_out(*samples, **kwds)
+5013.0s 174 23:56:03 [stage2] trial 6 COMPLETE value=0.3538464712283189 wall=194.5s best=0.5399231902630365
+5186.8s 175 23:58:57 [stage2] trial 7 COMPLETE value=0.46871475426257686 wall=173.8s best=0.5399231902630365
+5226.0s 176 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+5226.0s 177 res = hypotest_fun_out(*samples, **kwds)
+5226.0s 178 
+5226.0s 179 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+5226.0s 180 res = hypotest_fun_out(*samples, **kwds)
+5286.7s 181 00:00:37 [stage2] trial 8 COMPLETE value=0.4002658397234155 wall=99.7s best=0.5399231902630365
+5311.6s 182 00:01:02 [stage2] trial 9 COMPLETE value=0.016597524986906184 wall=24.9s best=0.5399231902630365
+5455.6s 183 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+5455.6s 184 res = hypotest_fun_out(*samples, **kwds)
+5455.6s 185 
+5455.6s 186 /usr/local/lib/python3.13/dist-packages/scipy/stats/_axis_nan_policy.py:579: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+5455.6s 187 res = hypotest_fun_out(*samples, **kwds)
+5474.4s 188 00:03:45 [stage2] trial 10 COMPLETE value=0.14283954419696088 wall=162.6s best=0.5399231902630365
+5565.5s 189 00:05:16 [stage2] trial 11 PRUNED value=0.6814673483173727 wall=-s best=0.5399231902630365
+5730.5s 190 00:08:01 [stage2] trial 12 COMPLETE value=0.39114735974405235 wall=164.9s best=0.5399231902630365
+5841.5s 191 00:09:52 [stage2] trial 13 PRUNED value=0.6399816864444035 wall=-s best=0.5399231902630365
+5951.0s 192 00:11:41 [stage2] trial 14 PRUNED value=0.6762184745601189 wall=-s best=0.5399231902630365
+6052.6s 193 00:13:23 [stage2] trial 15 COMPLETE value=0.306009712849836 wall=101.4s best=0.5399231902630365
+6215.1s 194 00:16:05 [stage2] trial 16 COMPLETE value=0.44811152112629643 wall=162.4s best=0.5399231902630365
+6304.8s 195 00:17:35 [stage2] trial 17 PRUNED value=0.6245922176233862 wall=-s best=0.5399231902630365
+6420.3s 196 00:19:31 [stage2] trial 18 COMPLETE value=0.44090546652779633 wall=115.4s best=0.5399231902630365
+6486.7s 197 00:20:37 [stage2] trial 19 COMPLETE value=0.4022698663684066 wall=66.2s best=0.5399231902630365
+6602.5s 198 00:22:33 [stage2] trial 20 COMPLETE value=0.4532683693019752 wall=115.7s best=0.5399231902630365
+6717.9s 199 00:24:28 [stage2] trial 21 COMPLETE value=0.45777319369337266 wall=115.3s best=0.5399231902630365
+6783.0s 200 00:25:33 [stage2] trial 22 PRUNED value=0.7725514490771638 wall=-s best=0.5399231902630365
+6855.2s 201 00:26:46 [stage2] trial 23 COMPLETE value=0.37914584515194294 wall=72.0s best=0.5399231902630365
+6972.0s 202 00:28:42 [stage2] trial 24 COMPLETE value=0.4198907217614193 wall=116.7s best=0.5399231902630365
+7035.4s 203 00:29:46 [stage2] trial 25 PRUNED value=0.6989235670607289 wall=-s best=0.5399231902630365
+7083.7s 204 00:30:34 [stage2] trial 26 COMPLETE value=0.1088346547676827 wall=48.0s best=0.5399231902630365
+7148.4s 205 00:31:39 [stage2] trial 27 COMPLETE value=0.4515025617653865 wall=64.7s best=0.5399231902630365
+7260.0s 206 00:33:30 [stage2] trial 28 PRUNED value=0.5416758362168449 wall=-s best=0.5399231902630365
+7325.1s 207 00:34:35 [stage2] trial 29 PRUNED value=0.6896947513765919 wall=-s best=0.5399231902630365
+7388.1s 208 00:35:38 [stage2] trial 30 PRUNED value=0.5694107842719573 wall=-s best=0.5399231902630365
+7431.2s 209 00:36:22 [stage2] trial 31 COMPLETE value=0.027792802363770852 wall=43.0s best=0.5399231902630365
+7529.6s 210 00:38:00 [stage2] trial 32 COMPLETE value=0.3085447632754765 wall=98.2s best=0.5399231902630365
+7592.8s 211 00:39:03 [stage2] trial 33 PRUNED value=0.7234402817697166 wall=-s best=0.5399231902630365
+7701.1s 212 00:40:52 [stage2] trial 34 PRUNED value=0.8332872293768104 wall=-s best=0.5399231902630365
+7891.0s 213 00:44:01 [stage2] trial 35 COMPLETE value=0.22783043461628996 wall=189.7s best=0.5399231902630365
+8009.7s 214 00:46:00 [stage2] trial 36 COMPLETE value=0.2812614687939068 wall=118.6s best=0.5399231902630365
+8196.6s 215 00:49:07 [stage2] trial 37 COMPLETE value=0.4277926697309681 wall=186.8s best=0.5399231902630365
+8311.9s 216 00:51:02 [stage2] trial 38 COMPLETE value=0.402440110940008 wall=115.1s best=0.5399231902630365
+8428.8s 217 00:52:59 [stage2] trial 39 COMPLETE value=0.42630222309053967 wall=116.7s best=0.5399231902630365
+8491.7s 218 00:54:02 [stage2] trial 40 PRUNED value=0.814017839196249 wall=-s best=0.5399231902630365
+8548.0s 219 00:54:58 [stage2] trial 41 PRUNED value=0.7191417493535888 wall=-s best=0.5399231902630365
+8660.4s 220 00:56:51 [stage2] trial 42 PRUNED value=0.7035874192229873 wall=-s best=0.5399231902630365
+8725.4s 221 00:57:56 [stage2] trial 43 PRUNED value=0.6181419040371242 wall=-s best=0.5399231902630365
+8841.6s 222 00:59:52 [stage2] trial 44 COMPLETE value=0.3258459595677054 wall=116.1s best=0.5399231902630365
+8940.1s 223 01:01:30 [stage2] trial 45 COMPLETE value=0.37465351947613185 wall=98.3s best=0.5399231902630365
+9003.1s 224 01:02:33 [stage2] trial 46 PRUNED value=0.7388679129297245 wall=-s best=0.5399231902630365
+9065.8s 225 01:03:36 [stage2] trial 47 PRUNED value=0.8019845918157836 wall=-s best=0.5399231902630365
+9130.2s 226 01:04:41 [stage2] trial 48 COMPLETE value=0.4081638650083615 wall=64.2s best=0.5399231902630365
+9203.3s 227 01:05:54 [stage2] trial 49 COMPLETE value=0.4410494085232471 wall=73.0s best=0.5399231902630365
+9260.1s 228 01:06:50 [stage2] trial 50 PRUNED value=0.7635201085844023 wall=-s best=0.5399231902630365
+9327.9s 229 01:07:58 [stage2] trial 51 COMPLETE value=0.5123905653649797 wall=67.7s best=0.5399231902630365
+9393.2s 230 01:09:04 [stage2] trial 52 COMPLETE value=0.4384759375280677 wall=65.2s best=0.5399231902630365
+9466.5s 231 01:10:17 [stage2] trial 53 COMPLETE value=0.38897077140822856 wall=73.1s best=0.5399231902630365
+9660.2s 232 01:13:31 [stage2] trial 54 COMPLETE value=0.5134030972655181 wall=193.6s best=0.5399231902630365
+9752.7s 233 01:15:03 [stage2] trial 55 PRUNED value=0.5900269942844898 wall=-s best=0.5399231902630365
+9826.6s 234 01:16:17 [stage2] trial 56 COMPLETE value=0.4181887459219889 wall=73.7s best=0.5399231902630365
+9945.1s 235 01:18:15 [stage2] trial 57 COMPLETE value=0.4129101039647112 wall=118.3s best=0.5399231902630365
+10138.8s 236 01:21:29 [stage2] trial 58 COMPLETE value=0.4646908058141158 wall=193.6s best=0.5399231902630365
+10205.5s 237 01:22:36 [stage2] trial 59 PRUNED value=0.7281297584841417 wall=-s best=0.5399231902630365
+10205.5s 238 01:22:36 [stage2] best value 0.5399 (trial 0): {'LAMBDA': 5.5, 'MEMORY_SIZE': 5000, 'FORGET_SAMPLE_FRAC': 0.2, 'KS_ALPHA': 0.05, 'MAE_EPOCHS': 20, 'MAE_LR': 0.001, 'MAE_BATCH': 32, 'MASK_RATIO': 0.75, 'ENC_CHANNELS': 32, 'LATENT_DIM': 16}
+10205.5s 239 01:22:36 Stage 2 did not improve on its starting point: stage2_best = stage1_best (paper values kept)
+10205.5s 240 
+10205.5s 241 stage1_best: changes vs v2 default (default -> tuned)
+10205.5s 242 LOF_NEIGHBORS: 20 -> 23
+10205.5s 243 KS_RULE: any -> bonferroni
+10205.5s 244 GAMMA: 2.0 -> 2.704937482567166
+10205.5s 245 N_BINS: 20 -> 30
+10205.5s 246 SSF_STEPS: 300 -> 100
+10205.5s 247 SSF_LR: 0.05 -> 0.11091819917467889
+10205.5s 248 SUMMARY_CLUSTERS: 10 -> 5
+10205.5s 249 TSNE_PERPLEXITY: 5 -> 9
+10205.5s 250 LOG1P: True -> False
+10205.5s 251 FIT_PREPROC_ON: all_benign_train -> first_task
+10205.5s 252 
+10205.5s 253 stage2_best: changes vs v2 default (default -> tuned)
+10205.5s 254 LOF_NEIGHBORS: 20 -> 23
+10205.5s 255 KS_RULE: any -> bonferroni
+10205.5s 256 GAMMA: 2.0 -> 2.704937482567166
+10205.5s 257 N_BINS: 20 -> 30
+10205.5s 258 SSF_STEPS: 300 -> 100
+10205.5s 259 SSF_LR: 0.05 -> 0.11091819917467889
+10205.5s 260 SUMMARY_CLUSTERS: 10 -> 5
+10205.5s 261 TSNE_PERPLEXITY: 5 -> 9
+10205.5s 262 LOG1P: True -> False
+10205.5s 263 FIT_PREPROC_ON: all_benign_train -> first_task
+10267.2s 264 01:23:38 final default seed 0: adj LL 0.1987 | raw LL 0.7368 BWT 0.0814 FWT 0.4791 | ROC LL 0.6075 (61.7s)
+10327.0s 265 01:24:37 final default seed 1: adj LL 0.0025 | raw LL 0.7115 BWT -0.0430 FWT 0.7287 | ROC LL 0.6112 (59.8s)
+10385.5s 266 01:25:36 final default seed 2: adj LL 0.1273 | raw LL 0.7395 BWT 0.0695 FWT 0.4893 | ROC LL 0.6355 (58.5s)
+10443.0s 267 01:26:33 final default seed 3: adj LL -0.0217 | raw LL 0.6787 BWT 0.0181 FWT 0.7266 | ROC LL 0.5934 (57.5s)
+10501.6s 268 01:27:32 final default seed 4: adj LL 0.0967 | raw LL 0.6303 BWT -0.0042 FWT 0.6781 | ROC LL 0.6019 (58.6s)
+10563.4s 269 01:28:34 final stage1_best seed 0: adj LL 0.2422 | raw LL 0.7314 BWT -0.0442 FWT 0.5260 | ROC LL 0.6378 (61.8s)
+10624.4s 270 01:29:35 final stage1_best seed 1: adj LL 0.5925 | raw LL 0.8238 BWT 0.0338 FWT 0.5291 | ROC LL 0.8189 (61.1s)
+10685.6s 271 01:30:36 final stage1_best seed 2: adj LL -0.0008 | raw LL 0.6941 BWT 0.0023 FWT 0.5100 | ROC LL 0.4777 (61.2s)
+10747.1s 272 01:31:37 final stage1_best seed 3: adj LL 0.5717 | raw LL 0.8122 BWT -0.0852 FWT 0.5730 | ROC LL 0.8436 (61.5s)
+10806.2s 273 01:32:37 final stage1_best seed 4: adj LL 0.3375 | raw LL 0.7575 BWT -0.0685 FWT 0.5319 | ROC LL 0.6930 (59.1s)
+10867.9s 274 01:33:38 final stage2_best seed 0: adj LL 0.2422 | raw LL 0.7314 BWT -0.0442 FWT 0.5260 | ROC LL 0.6378 (61.7s)
+10929.3s 275 01:34:40 final stage2_best seed 1: adj LL 0.5925 | raw LL 0.8238 BWT 0.0338 FWT 0.5291 | ROC LL 0.8189 (61.4s)
+10991.9s 276 01:35:42 final stage2_best seed 2: adj LL -0.0008 | raw LL 0.6941 BWT 0.0023 FWT 0.5100 | ROC LL 0.4777 (62.6s)
+11054.5s 277 01:36:45 final stage2_best seed 3: adj LL 0.5717 | raw LL 0.8122 BWT -0.0852 FWT 0.5730 | ROC LL 0.8436 (62.6s)
+11115.0s 278 01:37:45 final stage2_best seed 4: adj LL 0.3375 | raw LL 0.7575 BWT -0.0685 FWT 0.5319 | ROC LL 0.6930 (60.6s)
+11115.1s 279 adj_LL           adj_BWT          adj_FWT           raw_LL           raw_BWT          raw_FWT           roc_LL           roc_BWT          roc_FWT         infer_ms  n_seeds
+11115.1s 280 config
+11115.1s 281 default      0.0807 ± 0.0907   0.0759 ± 0.1574  0.0203 ± 0.3060  0.6994 ± 0.0457   0.0244 ± 0.0517  0.6203 ± 0.1260  0.6099 ± 0.0158   0.0333 ± 0.0673  0.5816 ± 0.2012  0.0157 ± 0.0014        5
+11115.1s 282 stage1_best  0.3486 ± 0.2464  -0.0863 ± 0.1246  0.1046 ± 0.1630  0.7638 ± 0.0546  -0.0323 ± 0.0496  0.5340 ± 0.0234  0.6942 ± 0.1483  -0.0366 ± 0.0473  0.5382 ± 0.0981  0.0159 ± 0.0009        5
+11115.1s 283 stage2_best  0.3486 ± 0.2464  -0.0863 ± 0.1246  0.1046 ± 0.1630  0.7638 ± 0.0546  -0.0323 ± 0.0496  0.5340 ± 0.0234  0.6942 ± 0.1483  -0.0366 ± 0.0473  0.5382 ± 0.0981  0.0162 ± 0.0007        5
+11115.1s 284 
+11115.1s 285 Paper (Table 4-6, CITADEL, UNSW-NB15, raw metrics): LL 0.8045 | BWT 0.1523 | FWT 0.9186
+11115.1s 286 v2 run (3 seeds, raw): LL 0.7238 | BWT 0.0405 | FWT 0.5794  <- 'default' should be close to this
+11115.1s 287 
+11115.1s 288 Paired differences vs default (tuned - default):
+11115.1s 289 config   stage1_best  stage2_best
+11115.1s 290 metric
+11115.1s 291 adj_BWT      -0.1621      -0.1621
+11115.1s 292 adj_FWT       0.0843       0.0843
+11115.1s 293 adj_LL        0.2679       0.2679
+11115.1s 294 raw_BWT      -0.0567      -0.0567
+11115.1s 295 raw_FWT      -0.0863      -0.0863
+11115.1s 296 raw_LL        0.0644       0.0644
+11115.1s 297 roc_BWT      -0.0699      -0.0699
+11115.1s 298 roc_FWT      -0.0434      -0.0434
+11115.1s 299 roc_LL        0.0843       0.0843
+11115.1s 300 config  metric  mean_diff   ci95  p_paired_t  n
+11115.1s 301 stage1_best  adj_LL     0.2679 0.4012      0.1373  5
+11115.1s 302 stage1_best adj_BWT    -0.1621 0.2787      0.1815  5
+11115.1s 303 stage1_best adj_FWT     0.0843 0.2405      0.3855  5
+11115.1s 304 stage1_best  raw_LL     0.0644 0.1038      0.1599  5
+11115.1s 305 stage1_best raw_BWT    -0.0567 0.0980      0.1834  5
+11115.1s 306 stage1_best raw_FWT    -0.0863 0.1390      0.1597  5
+11115.1s 307 stage1_best  roc_LL     0.0843 0.2005      0.3080  5
+11115.1s 308 stage1_best roc_BWT    -0.0699 0.1106      0.1540  5
+11115.1s 309 stage1_best roc_FWT    -0.0434 0.1714      0.5209  5
+11115.1s 310 stage2_best  adj_LL     0.2679 0.4012      0.1373  5
+11115.1s 311 stage2_best adj_BWT    -0.1621 0.2787      0.1815  5
+11115.1s 312 stage2_best adj_FWT     0.0843 0.2405      0.3855  5
+11115.1s 313 stage2_best  raw_LL     0.0644 0.1038      0.1599  5
+11115.1s 314 stage2_best raw_BWT    -0.0567 0.0980      0.1834  5
+11115.1s 315 stage2_best raw_FWT    -0.0863 0.1390      0.1597  5
+11115.1s 316 stage2_best  roc_LL     0.0843 0.2005      0.3080  5
+11115.1s 317 stage2_best roc_BWT    -0.0699 0.1106      0.1540  5
+11115.1s 318 stage2_best roc_FWT    -0.0434 0.1714      0.5209  5
+11115.3s 319 stage1: COMPLETE=33, PRUNED=7, FAIL=0
+11115.3s 320 stage2: COMPLETE=40, PRUNED=20, FAIL=0
+11118.5s 321 config drift_flagged    severity       levels       final_memory own_task_below_chance
+11118.5s 322 default         20/20 0.515-0.816 [1, 2, 3, 4]       [4065, 4378]                 11/25
+11118.5s 323 stage1_best         20/20 0.453-0.702    [1, 2, 3] [4314, 4744, 4745]                  9/25
+11118.5s 324 stage2_best         20/20 0.453-0.702    [1, 2, 3] [4314, 4744, 4745]                  9/25
+11119.0s 325 01:37:49 Total notebook time: 3.08 h
+11124.1s 326 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+11124.1s 327 cells[i][c] = re.sub('\\\\\|', '|', cell)
+11124.3s 328 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+11124.3s 329 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+11125.1s 330 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+11125.2s 331 [NbConvertApp] Writing 337078 bytes to __notebook__.ipynb
+11127.7s 332 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+11128.4s 333 [NbConvertApp] Support files will be in __results___files/
+11128.4s 334 [NbConvertApp] Making directory __results___files
+11128.4s 335 [NbConvertApp] Making directory __results___files
+11128.4s 336 [NbConvertApp] Making directory __results___files
+11128.4s 337 [NbConvertApp] Making directory __results___files
+11128.4s 338 [NbConvertApp] Writing 649919 bytes to __results__.html

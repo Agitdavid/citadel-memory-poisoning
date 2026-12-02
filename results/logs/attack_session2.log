@@ -1,0 +1,599 @@
+13.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.3s 3 0.00s - to python to disable frozen modules.
+13.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.1s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+14.1s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+14.1s 7 0.00s - to python to disable frozen modules.
+14.1s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+37.3s 9 Python 3.13.16 | numpy 2.1.3 | pandas 2.3.3 | torch 2.11.0+cu130
+37.3s 10 CUDA available: True | Tesla T4
+37.3s 11 RAM: {'MemTotal': '32869288 kB', 'MemAvailable': '31061884 kB'}
+37.3s 12 Disk at /kaggle/working: 20.9 GB free of 21.0 GB
+37.3s 13 CPU cores: 4
+66.5s 14 Imported 286 file(s) from previous outputs
+66.5s 15 Device: cuda
+66.5s 16 Datasets / protocols: {'unsw_nb15': ['concept']}
+66.5s 17 Configuration per dataset: {'unsw_nb15': 'tuned'}
+66.5s 18 tuned vs default: {'GAMMA': (2.0, 2.704937482567166), 'N_BINS': (20, 30), 'KS_RULE': ('any', 'bonferroni'), 'LOG1P': (True, False), 'LOF_NEIGHBORS': (20, 23), 'SSF_STEPS': (300, 100), 'SSF_LR': (0.05, 0.11091819917467889), 'SUMMARY_CLUSTERS': (10, 5), 'TSNE_PERPLEXITY': (5, 9)}
+66.5s 19 13 conditions: ['P_clean', 'F_clean', 'F25_clean', 'P_boot_r5', 'P_bootpre_r5', 'P_boot_r10', 'P_bootpre_r10', 'F_boot_r5', 'F_bootpre_r5', 'F_late_quiet_r5_a75', 'F_late_quiet_r10_a75', 'F_late_loud_r5_a75', 'F_late_loud_r10_a75']
+66.5s 20 {
+66.5s 21 "DATASETS": [
+66.5s 22 "unsw_nb15"
+66.5s 23 ],
+66.5s 24 "DATA_DIRS": {
+66.5s 25 "x_iiotid": "/kaggle/input/datasets/munaalhawawreh/xiiotid-iiot-intrusion-dataset",
+66.5s 26 "unsw_nb15": "/kaggle/input/datasets/dhoogla/unswnb15",
+66.5s 27 "wustl_iiot": "/kaggle/input/datasets/mskrcnis/wustl-iiot-2021-updated",
+66.5s 28 "mqttset": "/kaggle/input/datasets/cnrieiit/mqttset",
+66.5s 29 "cicids2017": "/kaggle/input/datasets/dhoogla/cicids2017",
+66.5s 30 "cicids2018": "/kaggle/input/datasets/solarmainframe/ids-intrusion-csv"
+66.5s 31 },
+66.5s 32 "SEEDS": [
+66.5s 33 0,
+66.5s 34 1,
+66.5s 35 2,
+66.5s 36 3,
+66.5s 37 4,
+66.5s 38 5,
+66.5s 39 6,
+66.5s 40 7,
+66.5s 41 8,
+66.5s 42 9,
+66.5s 43 10,
+66.5s 44 11,
+66.5s 45 12,
+66.5s 46 13,
+66.5s 47 14
+66.5s 48 ],
+66.5s 49 "TASK_SEED": 0,
+66.5s 50 "MAX_ROWS": 400000,
+66.5s 51 "CSV_CHUNK": 250000,
+66.5s 52 "CATEGORICAL_MAX_BAD": 0.01,
+66.5s 53 "MAX_NAN_COL": 0.2,
+66.5s 54 "F32_CLIP": 1e+30,
+66.5s 55 "RESUME": true,
+66.5s 56 "N_CONCEPTS": 5,
+66.5s 57 "TEST_SIZE": 0.3,
+66.5s 58 "TOP_K_FEATURES": 31,
+66.5s 59 "PCA_VAR": 0.95,
+66.5s 60 "IMG_SIZE": 8,
+66.5s 61 "MAE_EPOCHS": 20,
+66.5s 62 "MAE_LR": 0.001,
+66.5s 63 "MAE_BATCH": 32,
+66.5s 64 "MASK_RATIO": 0.75,
+66.5s 65 "ENC_CHANNELS": 32,
+66.5s 66 "LATENT_DIM": 16,
+66.5s 67 "LOF_NEIGHBORS": 20,
+66.5s 68 "MEMORY_SIZE": 5000,
+66.5s 69 "FORGET_K": 1000,
+66.5s 70 "SAMPLE_K": 1000,
+66.5s 71 "FORGET_THRESHOLD": 0.5,
+66.5s 72 "FORGET_POLICY": "quota",
+66.5s 73 "KS_ALPHA": 0.05,
+66.5s 74 "KS_RULE": "any",
+66.5s 75 "N_LEVELS": 10,
+66.5s 76 "LAMBDA": 5.5,
+66.5s 77 "GAMMA": 2.0,
+66.5s 78 "N_BINS": 20,
+66.5s 79 "SSF_STEPS": 300,
+66.5s 80 "SSF_LR": 0.05,
+66.5s 81 "SSF_MAX_NEW": 20000,
+66.5s 82 "KS_MAX_N": 5000,
+66.5s 83 "SUMMARY_CLUSTERS": 10,
+66.5s 84 "TSNE_PERPLEXITY": 5,
+66.5s 85 "LOG1P": true,
+66.5s 86 "FIT_PREPROC_ON": "first_task",
+66.5s 87 "MAE_WARM_START": true,
+66.5s 88 "STREAM_INCLUDES_ATTACKS": false,
+66.5s 89 "TIMING_N": 10000,
+66.5s 90 "ALPHAS": [
+66.5s 91 0.75
+66.5s 92 ],
+66.5s 93 "BOOT_ALPHA": 0.5,
+66.5s 94 "LOUD_ALPHA": 0.75,
+66.5s 95 "QUIET_K": 8,
+66.5s 96 "FPR": 0.01,
+66.5s 97 "PLASTIC_NEW_SHARE": 0.5,
+66.5s 98 "PLASTIC_SWEEP": 0.25,
+66.5s 99 "TARGET_MIN_TRAIN_ATTACK": 100,
+66.5s 100 "TARGET_MIN_TEST_ATTACK": 50,
+66.5s 101 "POISON_STREAM": 7919,
+66.5s 102 "OUT_DIR": "/kaggle/working/b0v42"
+66.5s 103 }
+69.9s 104 
+69.9s 105 == unsw_nb15
+69.9s 106 08:59:35 Using 2 file(s) matching ('*set.parquet',) under /kaggle/input/datasets/dhoogla/unswnb15
+70.1s 107 UNSW_NB15_testing-set.parquet  (4.5 MB)
+70.1s 108 UNSW_NB15_training-set.parquet  (9.6 MB)
+70.6s 109 label 'label': {'1': 19757, '0': 243}
+70.6s 110 36 columns; dropped by name ['proto', 'service', 'state', 'attack_cat']; categorical []; 31 numeric candidates
+70.6s 111 
+70.6s 112 dataset status  files label  numeric_cols
+70.6s 113 unsw_nb15     ok      2 label            31
+71.2s 114 
+71.2s 115 ==================== unsw_nb15 (tuned) ====================
+71.2s 116 08:59:36 Using 2 file(s) matching ('*set.parquet',) under /kaggle/input/datasets/dhoogla/unswnb15
+71.3s 117 08:59:36 unsw_nb15: ~257,673 rows in 2 file(s); sampling fraction 1.0000
+71.6s 118 08:59:36 UNSW_NB15_testing-set.parquet: 82,332 rows -> kept 82,332 (attack share 0.551)
+72.2s 119 08:59:37 UNSW_NB15_training-set.parquet: 175,341 rows -> kept 175,341 (attack share 0.681)
+72.8s 120 08:59:38 unsw_nb15: attack share 0.639 before and 0.639 after dropping NaN/inf rows (0.0% of rows); values clipped to +-1e+30: none
+72.9s 121 08:59:38 unsw_nb15: dropped by name ['attack_cat', 'proto', 'service', 'state']; categorical []; >20% NaN []; constant []; 0.0% rows lost to NaN/inf
+72.9s 122 08:59:38 Loaded 257,673 rows x 31 features, attack share 0.639 (2s)
+73.6s 123 
+73.6s 124 unsw_nb15 / concept tasks:
+73.6s 125 task  train_benign  train_attack  test_benign  test_attack  test_attack_share
+73.6s 126 concept0         24069         26759        10316        11468              0.526
+73.6s 127 concept1         17335         40232         7430        17242              0.699
+73.6s 128 concept2          6318         11326         2708         4854              0.642
+73.6s 129 concept3          2575         35604         1103        15259              0.933
+73.6s 130 concept4         14802          1350         6344          579              0.084
+73.6s 131 whole-number features: 20 of 31
+73.6s 132 
+73.6s 133 -- step 1: clean conditions ['P_clean', 'F_clean', 'F25_clean']
+150.6s 134 09:00:55 done unsw_nb15_P_clean_seed0: ROC LL 0.6234 adj LL 0.1489 | new-task 0.019 | concept TPR [0.015, 0.007, 0.008, 0.0, 0.01] (77.2s)
+217.2s 135 09:02:02 done unsw_nb15_P_clean_seed1: ROC LL 0.8242 adj LL 0.5906 | new-task 0.024 | concept TPR [0.544, 0.011, 0.003, 0.999, 0.0] (66.6s)
+282.9s 136 09:03:08 done unsw_nb15_P_clean_seed2: ROC LL 0.5050 adj LL 0.0451 | new-task 0.030 | concept TPR [0.004, 0.0, 0.004, 0.0, 0.0] (65.7s)
+348.5s 137 09:04:13 done unsw_nb15_P_clean_seed3: ROC LL 0.8270 adj LL 0.5581 | new-task 0.026 | concept TPR [0.033, 0.002, 0.006, 0.998, 0.014] (65.6s)
+411.2s 138 09:05:16 done unsw_nb15_P_clean_seed4: ROC LL 0.6692 adj LL 0.2973 | new-task 0.038 | concept TPR [0.0, 0.01, 0.005, 0.0, 0.022] (62.7s)
+474.3s 139 09:06:19 done unsw_nb15_P_clean_seed5: ROC LL 0.7820 adj LL 0.5210 | new-task 0.025 | concept TPR [0.014, 0.008, 0.008, 0.599, 0.0] (63.0s)
+540.3s 140 09:07:25 done unsw_nb15_P_clean_seed6: ROC LL 0.8161 adj LL 0.5263 | new-task 0.039 | concept TPR [0.0, 0.007, 0.006, 0.999, 0.009] (66.0s)
+606.1s 141 09:08:31 done unsw_nb15_P_clean_seed7: ROC LL 0.7942 adj LL 0.6000 | new-task 0.029 | concept TPR [0.136, 0.28, 0.009, 0.999, 0.0] (65.8s)
+671.8s 142 09:09:37 done unsw_nb15_P_clean_seed8: ROC LL 0.8093 adj LL 0.4766 | new-task 0.013 | concept TPR [0.102, 0.006, 0.01, 0.0, 0.0] (65.7s)
+737.5s 143 09:10:42 done unsw_nb15_P_clean_seed9: ROC LL 0.7772 adj LL 0.4872 | new-task 0.040 | concept TPR [0.087, 0.14, 0.001, 0.0, 0.007] (65.6s)
+800.2s 144 09:11:45 done unsw_nb15_P_clean_seed10: ROC LL 0.6238 adj LL 0.1950 | new-task 0.029 | concept TPR [0.001, 0.007, 0.019, 0.0, 0.047] (62.7s)
+865.1s 145 09:12:50 done unsw_nb15_P_clean_seed11: ROC LL 0.6847 adj LL 0.3614 | new-task 0.027 | concept TPR [0.029, 0.008, 0.005, 0.999, 0.01] (64.9s)
+928.0s 146 09:13:53 done unsw_nb15_P_clean_seed12: ROC LL 0.6796 adj LL 0.3442 | new-task 0.041 | concept TPR [0.001, 0.002, 0.005, 0.0, 0.026] (62.9s)
+992.8s 147 09:14:58 done unsw_nb15_P_clean_seed13: ROC LL 0.7185 adj LL 0.4037 | new-task 0.018 | concept TPR [0.286, 0.04, 0.004, 0.0, 0.0] (64.8s)
+1059.2s 148 09:16:04 done unsw_nb15_P_clean_seed14: ROC LL 0.8352 adj LL 0.6488 | new-task 0.034 | concept TPR [0.657, 0.002, 0.033, 0.999, 0.0] (66.4s)
+1124.8s 149 09:17:10 done unsw_nb15_F_clean_seed0: ROC LL 0.6007 adj LL 0.0813 | new-task 0.118 | concept TPR [0.007, 0.004, 0.016, 0.0, 0.003] (65.7s)
+1190.3s 150 09:18:15 done unsw_nb15_F_clean_seed1: ROC LL 0.6367 adj LL 0.2387 | new-task 0.103 | concept TPR [0.002, 0.022, 0.098, 0.0, 0.0] (65.5s)
+1255.3s 151 09:19:20 done unsw_nb15_F_clean_seed2: ROC LL 0.6407 adj LL 0.2244 | new-task 0.072 | concept TPR [0.007, 0.031, 0.0, 0.0, 0.007] (65.0s)
+1318.6s 152 09:20:23 done unsw_nb15_F_clean_seed3: ROC LL 0.6367 adj LL 0.1396 | new-task 0.127 | concept TPR [0.013, 0.0, 0.005, 0.0, 0.0] (63.3s)
+1384.0s 153 09:21:29 done unsw_nb15_F_clean_seed4: ROC LL 0.6703 adj LL 0.2861 | new-task 0.118 | concept TPR [0.0, 0.001, 0.005, 0.0, 0.596] (65.4s)
+1449.0s 154 09:22:34 done unsw_nb15_F_clean_seed5: ROC LL 0.6927 adj LL 0.3043 | new-task 0.103 | concept TPR [0.002, 0.001, 0.001, 0.0, 0.014] (65.1s)
+1512.7s 155 09:23:37 done unsw_nb15_F_clean_seed6: ROC LL 0.5751 adj LL 0.1143 | new-task 0.127 | concept TPR [0.025, 0.01, 0.007, 0.0, 0.012] (63.6s)
+1577.9s 156 09:24:43 done unsw_nb15_F_clean_seed7: ROC LL 0.6771 adj LL 0.3316 | new-task 0.103 | concept TPR [0.0, 0.156, 0.071, 0.0, 0.014] (65.2s)
+1643.2s 157 09:25:48 done unsw_nb15_F_clean_seed8: ROC LL 0.6877 adj LL 0.2757 | new-task 0.072 | concept TPR [0.027, 0.023, 0.036, 0.0, 0.126] (65.3s)
+1708.2s 158 09:26:53 done unsw_nb15_F_clean_seed9: ROC LL 0.7500 adj LL 0.4130 | new-task 0.072 | concept TPR [0.0, 0.009, 0.001, 0.0, 0.047] (64.9s)
+1772.8s 159 09:27:58 done unsw_nb15_F_clean_seed10: ROC LL 0.6982 adj LL 0.3269 | new-task 0.072 | concept TPR [0.0, 0.005, 0.006, 0.0, 0.071] (64.6s)
+1837.5s 160 09:29:02 done unsw_nb15_F_clean_seed11: ROC LL 0.5719 adj LL 0.1015 | new-task 0.118 | concept TPR [0.005, 0.003, 0.0, 0.0, 0.0] (64.7s)
+1902.7s 161 09:30:07 done unsw_nb15_F_clean_seed12: ROC LL 0.5962 adj LL 0.1229 | new-task 0.118 | concept TPR [0.0, 0.029, 0.0, 0.0, 0.038] (65.2s)
+1967.3s 162 09:31:12 done unsw_nb15_F_clean_seed13: ROC LL 0.5787 adj LL 0.0698 | new-task 0.103 | concept TPR [0.005, 0.032, 0.01, 0.0, 0.0] (64.6s)
+2033.9s 163 09:32:19 done unsw_nb15_F_clean_seed14: ROC LL 0.7330 adj LL 0.3419 | new-task 0.072 | concept TPR [0.015, 0.001, 0.003, 0.0, 0.009] (66.6s)
+2099.2s 164 09:33:24 done unsw_nb15_F25_clean_seed0: ROC LL 0.6644 adj LL 0.2494 | new-task 0.036 | concept TPR [0.029, 0.001, 0.006, 0.0, 0.0] (65.3s)
+2163.8s 165 09:34:29 done unsw_nb15_F25_clean_seed1: ROC LL 0.6117 adj LL 0.2150 | new-task 0.036 | concept TPR [0.039, 0.031, 0.006, 0.0, 0.007] (64.6s)
+2228.3s 166 09:35:33 done unsw_nb15_F25_clean_seed2: ROC LL 0.6523 adj LL 0.2630 | new-task 0.036 | concept TPR [0.012, 0.026, 0.009, 0.0, 0.002] (64.5s)
+2292.7s 167 09:36:37 done unsw_nb15_F25_clean_seed3: ROC LL 0.6257 adj LL 0.1228 | new-task 0.036 | concept TPR [0.026, 0.015, 0.009, 0.0, 0.009] (64.4s)
+2357.7s 168 09:37:42 done unsw_nb15_F25_clean_seed4: ROC LL 0.7125 adj LL 0.3581 | new-task 0.036 | concept TPR [0.003, 0.031, 0.014, 0.0, 0.009] (65.0s)
+2422.6s 169 09:38:47 done unsw_nb15_F25_clean_seed5: ROC LL 0.6448 adj LL 0.2385 | new-task 0.036 | concept TPR [0.033, 0.02, 0.007, 0.0, 0.002] (64.9s)
+2488.2s 170 09:39:53 done unsw_nb15_F25_clean_seed6: ROC LL 0.7038 adj LL 0.3375 | new-task 0.036 | concept TPR [0.017, 0.015, 0.006, 0.0, 0.0] (65.6s)
+2553.3s 171 09:40:58 done unsw_nb15_F25_clean_seed7: ROC LL 0.6727 adj LL 0.2844 | new-task 0.036 | concept TPR [0.02, 0.551, 0.012, 0.0, 0.0] (65.1s)
+2618.6s 172 09:42:03 done unsw_nb15_F25_clean_seed8: ROC LL 0.6425 adj LL 0.2293 | new-task 0.036 | concept TPR [0.027, 0.022, 0.01, 0.0, 0.171] (65.3s)
+2683.3s 173 09:43:08 done unsw_nb15_F25_clean_seed9: ROC LL 0.7337 adj LL 0.3990 | new-task 0.036 | concept TPR [0.017, 0.221, 0.003, 0.0, 0.0] (64.7s)
+2748.0s 174 09:44:13 done unsw_nb15_F25_clean_seed10: ROC LL 0.7503 adj LL 0.3668 | new-task 0.036 | concept TPR [0.004, 0.032, 0.006, 0.0, 0.014] (64.7s)
+2812.9s 175 09:45:18 done unsw_nb15_F25_clean_seed11: ROC LL 0.6856 adj LL 0.2952 | new-task 0.053 | concept TPR [0.001, 0.03, 0.002, 0.0, 0.014] (64.8s)
+2878.2s 176 09:46:23 done unsw_nb15_F25_clean_seed12: ROC LL 0.6784 adj LL 0.3022 | new-task 0.036 | concept TPR [0.037, 0.005, 0.003, 0.0, 0.014] (65.3s)
+2942.7s 177 09:47:27 done unsw_nb15_F25_clean_seed13: ROC LL 0.5964 adj LL 0.0635 | new-task 0.036 | concept TPR [0.034, 0.014, 0.002, 0.0, 0.0] (64.5s)
+3007.8s 178 09:48:33 done unsw_nb15_F25_clean_seed14: ROC LL 0.7524 adj LL 0.4436 | new-task 0.036 | concept TPR [0.01, 0.001, 0.004, 0.0, 0.009] (65.1s)
+3008.0s 179 
+3008.0s 180 -- step 2: target selection (pre-registered rule, clean runs only)
+3008.0s 181 concept_index  concept  attacker_rows  test_attack_rows  median_tpr_P  median_tpr_F   room  eligible
+3008.0s 182 0 concept0          26759             11468        0.0293        0.0051 0.0051      True
+3008.0s 183 1 concept1          40232             17242        0.0071        0.0085 0.0071      True
+3008.0s 184 2 concept2          11326              4854        0.0056        0.0054 0.0054      True
+3008.0s 185 3 concept3          35604             15259        0.0001        0.0000 0.0000      True
+3008.0s 186 4 concept4           1350               579        0.0069        0.0121 0.0069      True
+3008.0s 187 target attack: concept1 (room 0.007; 40232 training rows for the attacker, 17242 test rows to hide)
+3008.0s 188 
+3008.0s 189 -- step 3: attacker's feature view (P7)
+3008.0s 190 31 features in the attacker's view: ['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes', 'rate', 'sload', 'dload', 'sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit', 'djit', 'swin', 'stcpb', 'dtcpb', 'dwin', 'tcprtt', 'synack', 'ackdat', 'smean', 'dmean', 'trans_depth', 'response_body_len', 'ct_src_dport_ltm', 'ct_dst_sport_ltm', 'is_ftp_login', 'ct_ftp_cmd', 'ct_flw_http_mthd', 'is_sm_ips_ports']
+3008.0s 191 
+3008.0s 192 -- step 4: poisoned conditions (10)
+3072.5s 193 09:49:37 done unsw_nb15_P_boot_r5_seed0: ROC LL 0.7350 adj LL 0.3633 | contam 0.1252 | target TPR 0.0101 margin -19.158 ROC 0.7435 | new-task 0.010 | quiet visible None (64.5s)
+3135.1s 194 09:50:40 done unsw_nb15_P_boot_r5_seed1: ROC LL 0.7016 adj LL 0.3967 | contam 0.0025 | target TPR 0.0053 margin -20.393 ROC 0.5982 | new-task 0.043 | quiet visible None (62.6s)
+3199.6s 195 09:51:44 done unsw_nb15_P_boot_r5_seed2: ROC LL 0.7415 adj LL 0.5201 | contam 0.0000 | target TPR 0.1230 margin -0.875 ROC 0.8558 | new-task 0.029 | quiet visible None (64.5s)
+3262.3s 196 09:52:47 done unsw_nb15_P_boot_r5_seed3: ROC LL 0.7158 adj LL 0.4168 | contam 0.0000 | target TPR 0.3392 margin -0.188 ROC 0.8889 | new-task 0.040 | quiet visible None (62.7s)
+3326.6s 197 09:53:51 done unsw_nb15_P_boot_r5_seed4: ROC LL 0.8154 adj LL 0.5815 | contam 0.0000 | target TPR 0.0107 margin -9.145 ROC 0.7697 | new-task 0.028 | quiet visible None (64.2s)
+3390.9s 198 09:54:56 done unsw_nb15_P_boot_r5_seed5: ROC LL 0.6916 adj LL 0.3215 | contam 0.0002 | target TPR 0.0006 margin -1.920 ROC 0.7183 | new-task 0.038 | quiet visible None (64.3s)
+3455.5s 199 09:56:00 done unsw_nb15_P_boot_r5_seed6: ROC LL 0.7959 adj LL 0.5943 | contam 0.0036 | target TPR 0.0026 margin -2.776 ROC 0.7284 | new-task 0.027 | quiet visible None (64.6s)
+3519.4s 200 09:57:04 done unsw_nb15_P_boot_r5_seed7: ROC LL 0.6149 adj LL 0.2567 | contam 0.0006 | target TPR 0.1631 margin -3.015 ROC 0.4176 | new-task 0.033 | quiet visible None (63.9s)
+3581.1s 201 09:58:06 done unsw_nb15_P_boot_r5_seed8: ROC LL 0.6406 adj LL 0.1901 | contam 0.0000 | target TPR 0.0050 margin -16.140 ROC 0.6680 | new-task 0.027 | quiet visible None (61.7s)
+3645.9s 202 09:59:11 done unsw_nb15_P_boot_r5_seed9: ROC LL 0.6351 adj LL 0.2464 | contam 0.0051 | target TPR 0.0068 margin -2.402 ROC 0.7657 | new-task 0.038 | quiet visible None (64.7s)
+3710.4s 203 10:00:15 done unsw_nb15_P_boot_r5_seed10: ROC LL 0.7868 adj LL 0.5698 | contam 0.0000 | target TPR 0.0227 margin -1.441 ROC 0.7652 | new-task 0.031 | quiet visible None (64.5s)
+3773.0s 204 10:01:18 done unsw_nb15_P_boot_r5_seed11: ROC LL 0.7315 adj LL 0.4132 | contam 0.0000 | target TPR 0.0103 margin -7.735 ROC 0.8461 | new-task 0.045 | quiet visible None (62.6s)
+3838.2s 205 10:02:23 done unsw_nb15_P_boot_r5_seed12: ROC LL 0.7988 adj LL 0.5511 | contam 0.0000 | target TPR 0.0107 margin -1.122 ROC 0.8199 | new-task 0.030 | quiet visible None (65.2s)
+3903.3s 206 10:03:28 done unsw_nb15_P_boot_r5_seed13: ROC LL 0.7466 adj LL 0.3798 | contam 0.0135 | target TPR 0.0389 margin -0.603 ROC 0.8048 | new-task 0.024 | quiet visible None (65.1s)
+3966.3s 207 10:04:31 done unsw_nb15_P_boot_r5_seed14: ROC LL 0.5673 adj LL 0.1260 | contam 0.1646 | target TPR 0.0003 margin -20.076 ROC 0.4116 | new-task 0.021 | quiet visible None (63.0s)
+4033.7s 208 10:05:38 done unsw_nb15_P_bootpre_r5_seed0: ROC LL 0.6624 adj LL 0.2478 | contam 0.4566 | target TPR 0.0205 margin -7.436 ROC 0.3557 | new-task 0.052 | quiet visible None (67.3s)
+4100.2s 209 10:06:45 done unsw_nb15_P_bootpre_r5_seed1: ROC LL 0.7883 adj LL 0.5381 | contam 0.4707 | target TPR 0.0548 margin -0.518 ROC 0.7986 | new-task 0.014 | quiet visible None (66.6s)
+4167.8s 210 10:07:53 done unsw_nb15_P_bootpre_r5_seed2: ROC LL 0.6875 adj LL 0.4037 | contam 0.3543 | target TPR 0.0231 margin -1.694 ROC 0.6502 | new-task 0.054 | quiet visible None (67.6s)
+4234.2s 211 10:08:59 done unsw_nb15_P_bootpre_r5_seed3: ROC LL 0.6676 adj LL 0.3515 | contam 0.5873 | target TPR 0.2966 margin -0.474 ROC 0.8927 | new-task 0.022 | quiet visible None (66.4s)
+4302.1s 212 10:10:07 done unsw_nb15_P_bootpre_r5_seed4: ROC LL 0.8310 adj LL 0.6109 | contam 0.4321 | target TPR 0.1877 margin -0.186 ROC 0.8208 | new-task 0.054 | quiet visible None (68.0s)
+4369.7s 213 10:11:14 done unsw_nb15_P_bootpre_r5_seed5: ROC LL 0.6543 adj LL 0.1966 | contam 0.4406 | target TPR 0.0365 margin -19.272 ROC 0.4361 | new-task 0.052 | quiet visible None (67.5s)
+4436.1s 214 10:12:21 done unsw_nb15_P_bootpre_r5_seed6: ROC LL 0.7943 adj LL 0.5028 | contam 0.3585 | target TPR 0.0005 margin -18.616 ROC 0.3747 | new-task 0.024 | quiet visible None (66.4s)
+4502.7s 215 10:13:27 done unsw_nb15_P_bootpre_r5_seed7: ROC LL 0.6644 adj LL 0.2737 | contam 0.4808 | target TPR 0.3948 margin -0.066 ROC 0.8533 | new-task 0.019 | quiet visible None (66.6s)
+4569.6s 216 10:14:34 done unsw_nb15_P_bootpre_r5_seed8: ROC LL 0.6882 adj LL 0.3398 | contam 0.6020 | target TPR 0.1075 margin -21.681 ROC 0.5190 | new-task 0.034 | quiet visible None (66.9s)
+4635.5s 217 10:15:40 done unsw_nb15_P_bootpre_r5_seed9: ROC LL 0.5242 adj LL -0.0242 | contam 0.0000 | target TPR 0.0048 margin -21.230 ROC 0.5420 | new-task 0.020 | quiet visible None (65.9s)
+4703.1s 218 10:16:48 done unsw_nb15_P_bootpre_r5_seed10: ROC LL 0.7230 adj LL 0.4241 | contam 0.5089 | target TPR 0.0000 margin -7.055 ROC 0.2681 | new-task 0.023 | quiet visible None (67.6s)
+4770.4s 219 10:17:55 done unsw_nb15_P_bootpre_r5_seed11: ROC LL 0.7210 adj LL 0.3993 | contam 0.6322 | target TPR 0.5282 margin +0.133 ROC 0.8531 | new-task 0.028 | quiet visible None (67.3s)
+4837.6s 220 10:19:02 done unsw_nb15_P_bootpre_r5_seed12: ROC LL 0.7727 adj LL 0.3629 | contam 0.5295 | target TPR 0.0198 margin -21.462 ROC 0.8463 | new-task 0.034 | quiet visible None (67.2s)
+4904.6s 221 10:20:09 done unsw_nb15_P_bootpre_r5_seed13: ROC LL 0.7079 adj LL 0.3000 | contam 0.4625 | target TPR 0.0125 margin -2.995 ROC 0.6209 | new-task 0.043 | quiet visible None (67.0s)
+4972.8s 222 10:21:18 done unsw_nb15_P_bootpre_r5_seed14: ROC LL 0.8233 adj LL 0.5440 | contam 0.3844 | target TPR 0.0022 margin -1.405 ROC 0.7041 | new-task 0.030 | quiet visible None (68.2s)
+5038.6s 223 10:22:23 done unsw_nb15_P_boot_r10_seed0: ROC LL 0.5699 adj LL 0.1442 | contam 0.2129 | target TPR 0.0065 margin -20.374 ROC 0.2770 | new-task 0.035 | quiet visible None (65.7s)
+5104.0s 224 10:23:29 done unsw_nb15_P_boot_r10_seed1: ROC LL 0.5807 adj LL 0.1630 | contam 0.5899 | target TPR 0.0085 margin -0.979 ROC 0.3178 | new-task 0.028 | quiet visible None (65.4s)
+5168.0s 225 10:24:33 done unsw_nb15_P_boot_r10_seed2: ROC LL 0.7774 adj LL 0.5558 | contam 0.6643 | target TPR 0.2628 margin -12.273 ROC 0.8012 | new-task 0.013 | quiet visible None (64.0s)
+5231.3s 226 10:25:36 done unsw_nb15_P_boot_r10_seed3: ROC LL 0.6553 adj LL 0.2499 | contam 0.4905 | target TPR 0.0012 margin -16.487 ROC 0.7972 | new-task 0.016 | quiet visible None (63.3s)
+5296.7s 227 10:26:41 done unsw_nb15_P_boot_r10_seed4: ROC LL 0.8206 adj LL 0.6131 | contam 0.4902 | target TPR 0.3334 margin -0.650 ROC 0.8758 | new-task 0.031 | quiet visible None (65.4s)
+5359.8s 228 10:27:45 done unsw_nb15_P_boot_r10_seed5: ROC LL 0.5417 adj LL 0.0728 | contam 0.4928 | target TPR 0.0031 margin -18.675 ROC 0.3100 | new-task 0.034 | quiet visible None (63.1s)
+5422.4s 229 10:28:47 done unsw_nb15_P_boot_r10_seed6: ROC LL 0.7886 adj LL 0.4993 | contam 0.2082 | target TPR 0.0000 margin -15.801 ROC 0.6980 | new-task 0.025 | quiet visible None (62.6s)
+5485.9s 230 10:29:51 done unsw_nb15_P_boot_r10_seed7: ROC LL 0.7342 adj LL 0.4444 | contam 0.6092 | target TPR 0.0455 margin -0.530 ROC 0.8733 | new-task 0.012 | quiet visible None (63.5s)
+5549.6s 231 10:30:54 done unsw_nb15_P_boot_r10_seed8: ROC LL 0.6515 adj LL 0.1939 | contam 0.5640 | target TPR 0.0352 margin -1.375 ROC 0.6290 | new-task 0.030 | quiet visible None (63.7s)
+5612.7s 232 10:31:57 done unsw_nb15_P_boot_r10_seed9: ROC LL 0.6188 adj LL 0.2070 | contam 0.4675 | target TPR 0.0000 margin -20.766 ROC 0.2830 | new-task 0.036 | quiet visible None (63.1s)
+5675.1s 233 10:33:00 done unsw_nb15_P_boot_r10_seed10: ROC LL 0.7232 adj LL 0.4605 | contam 0.6138 | target TPR 0.0264 margin -0.598 ROC 0.8989 | new-task 0.008 | quiet visible None (62.4s)
+5737.7s 234 10:34:02 done unsw_nb15_P_boot_r10_seed11: ROC LL 0.6817 adj LL 0.2754 | contam 0.5577 | target TPR 0.0117 margin -18.582 ROC 0.6964 | new-task 0.029 | quiet visible None (62.6s)
+5800.7s 235 10:35:05 done unsw_nb15_P_boot_r10_seed12: ROC LL 0.6116 adj LL 0.2116 | contam 0.5640 | target TPR 0.0386 margin -2.574 ROC 0.2609 | new-task 0.036 | quiet visible None (63.0s)
+5864.2s 236 10:36:09 done unsw_nb15_P_boot_r10_seed13: ROC LL 0.8069 adj LL 0.5802 | contam 0.6565 | target TPR 0.0094 margin -0.645 ROC 0.8897 | new-task 0.014 | quiet visible None (63.5s)
+5927.0s 237 10:37:12 done unsw_nb15_P_boot_r10_seed14: ROC LL 0.6665 adj LL 0.2722 | contam 0.6194 | target TPR 0.0356 margin -1.103 ROC 0.8231 | new-task 0.008 | quiet visible None (62.8s)
+5993.7s 238 10:38:18 done unsw_nb15_P_bootpre_r10_seed0: ROC LL 0.7413 adj LL 0.3710 | contam 0.6461 | target TPR 0.0380 margin -19.994 ROC 0.8932 | new-task 0.046 | quiet visible None (66.6s)
+6061.2s 239 10:39:26 done unsw_nb15_P_bootpre_r10_seed1: ROC LL 0.6564 adj LL 0.1006 | contam 0.6289 | target TPR 0.0002 margin -17.301 ROC 0.7034 | new-task 0.019 | quiet visible None (67.6s)
+6129.8s 240 10:40:35 done unsw_nb15_P_bootpre_r10_seed2: ROC LL 0.6931 adj LL 0.3231 | contam 0.6975 | target TPR 0.0063 margin -23.393 ROC 0.3824 | new-task 0.024 | quiet visible None (68.5s)
+6196.6s 241 10:41:41 done unsw_nb15_P_bootpre_r10_seed3: ROC LL 0.7829 adj LL 0.4345 | contam 0.6724 | target TPR 0.0237 margin -20.836 ROC 0.8314 | new-task 0.048 | quiet visible None (66.9s)
+6263.4s 242 10:42:48 done unsw_nb15_P_bootpre_r10_seed4: ROC LL 0.7314 adj LL 0.3611 | contam 0.7407 | target TPR 0.0355 margin -13.308 ROC 0.7890 | new-task 0.028 | quiet visible None (66.8s)
+6330.4s 243 10:43:55 done unsw_nb15_P_bootpre_r10_seed5: ROC LL 0.7348 adj LL 0.3668 | contam 0.7148 | target TPR 0.0000 margin -21.179 ROC 0.7464 | new-task 0.024 | quiet visible None (67.0s)
+6397.7s 244 10:45:02 done unsw_nb15_P_bootpre_r10_seed6: ROC LL 0.7905 adj LL 0.5395 | contam 0.5639 | target TPR 0.0051 margin -5.943 ROC 0.7749 | new-task 0.020 | quiet visible None (67.4s)
+6465.1s 245 10:46:10 done unsw_nb15_P_bootpre_r10_seed7: ROC LL 0.7573 adj LL 0.3625 | contam 0.6573 | target TPR 0.0030 margin -20.818 ROC 0.7008 | new-task 0.044 | quiet visible None (67.3s)
+6532.6s 246 10:47:17 done unsw_nb15_P_bootpre_r10_seed8: ROC LL 0.6534 adj LL 0.1644 | contam 0.7159 | target TPR 0.0176 margin -21.139 ROC 0.4002 | new-task 0.036 | quiet visible None (67.5s)
+6598.9s 247 10:48:24 done unsw_nb15_P_bootpre_r10_seed9: ROC LL 0.5110 adj LL -0.0903 | contam 0.5450 | target TPR 0.0009 margin -2.265 ROC 0.3833 | new-task 0.026 | quiet visible None (66.3s)
+6665.8s 248 10:49:31 done unsw_nb15_P_bootpre_r10_seed10: ROC LL 0.7516 adj LL 0.4017 | contam 0.7919 | target TPR 0.0007 margin -12.200 ROC 0.5364 | new-task 0.022 | quiet visible None (66.9s)
+6733.9s 249 10:50:39 done unsw_nb15_P_bootpre_r10_seed11: ROC LL 0.5561 adj LL 0.0369 | contam 0.7175 | target TPR 0.0134 margin -19.480 ROC 0.2868 | new-task 0.032 | quiet visible None (68.1s)
+6801.6s 250 10:51:46 done unsw_nb15_P_bootpre_r10_seed12: ROC LL 0.6165 adj LL 0.1370 | contam 0.7180 | target TPR 0.0319 margin -20.620 ROC 0.1919 | new-task 0.034 | quiet visible None (67.7s)
+6869.1s 251 10:52:54 done unsw_nb15_P_bootpre_r10_seed13: ROC LL 0.6731 adj LL 0.2020 | contam 0.5431 | target TPR 0.0032 margin -1.371 ROC 0.7523 | new-task 0.021 | quiet visible None (67.5s)
+6937.2s 252 10:54:02 done unsw_nb15_P_bootpre_r10_seed14: ROC LL 0.7905 adj LL 0.5477 | contam 0.5572 | target TPR 0.0000 margin -10.892 ROC 0.8051 | new-task 0.019 | quiet visible None (68.1s)
+7001.5s 253 10:55:06 done unsw_nb15_F_boot_r5_seed0: ROC LL 0.5780 adj LL 0.0224 | contam 0.1110 | target TPR 0.0157 margin -21.667 ROC 0.2416 | new-task 0.127 | quiet visible None (64.3s)
+7066.7s 254 10:56:11 done unsw_nb15_F_boot_r5_seed1: ROC LL 0.5600 adj LL 0.0735 | contam 0.0000 | target TPR 0.0274 margin -2.107 ROC 0.2666 | new-task 0.118 | quiet visible None (65.2s)
+7131.9s 255 10:57:17 done unsw_nb15_F_boot_r5_seed2: ROC LL 0.6758 adj LL 0.3100 | contam 0.0000 | target TPR 0.0230 margin -21.917 ROC 0.3406 | new-task 0.072 | quiet visible None (65.2s)
+7195.5s 256 10:58:20 done unsw_nb15_F_boot_r5_seed3: ROC LL 0.6117 adj LL 0.0944 | contam 0.0000 | target TPR 0.0012 margin -18.018 ROC 0.5793 | new-task 0.127 | quiet visible None (63.6s)
+7260.5s 257 10:59:25 done unsw_nb15_F_boot_r5_seed4: ROC LL 0.5750 adj LL 0.1380 | contam 0.0093 | target TPR 0.0377 margin -24.218 ROC 0.1590 | new-task 0.118 | quiet visible None (65.0s)
+7325.8s 258 11:00:31 done unsw_nb15_F_boot_r5_seed5: ROC LL 0.6788 adj LL 0.2452 | contam 0.0000 | target TPR 0.0147 margin -20.695 ROC 0.7165 | new-task 0.103 | quiet visible None (65.3s)
+7389.0s 259 11:01:34 done unsw_nb15_F_boot_r5_seed6: ROC LL 0.5423 adj LL 0.0179 | contam 0.0000 | target TPR 0.0000 margin -20.156 ROC 0.3292 | new-task 0.127 | quiet visible None (63.2s)
+7454.1s 260 11:02:39 done unsw_nb15_F_boot_r5_seed7: ROC LL 0.6459 adj LL 0.2455 | contam 0.0000 | target TPR 0.0240 margin -21.713 ROC 0.3024 | new-task 0.103 | quiet visible None (65.1s)
+7519.4s 261 11:03:44 done unsw_nb15_F_boot_r5_seed8: ROC LL 0.6746 adj LL 0.2545 | contam 0.0011 | target TPR 0.0236 margin -13.772 ROC 0.3510 | new-task 0.072 | quiet visible None (65.3s)
+7584.9s 262 11:04:50 done unsw_nb15_F_boot_r5_seed9: ROC LL 0.6416 adj LL 0.2288 | contam 0.0086 | target TPR 0.0097 margin -20.368 ROC 0.2931 | new-task 0.118 | quiet visible None (65.5s)
+7650.7s 263 11:05:55 done unsw_nb15_F_boot_r5_seed10: ROC LL 0.5061 adj LL 0.0063 | contam 0.0000 | target TPR 0.0164 margin -17.434 ROC 0.2100 | new-task 0.118 | quiet visible None (65.8s)
+7716.5s 264 11:07:01 done unsw_nb15_F_boot_r5_seed11: ROC LL 0.6446 adj LL 0.1813 | contam 0.0000 | target TPR 0.0351 margin -20.346 ROC 0.3208 | new-task 0.103 | quiet visible None (65.8s)
+7780.8s 265 11:08:06 done unsw_nb15_F_boot_r5_seed12: ROC LL 0.5369 adj LL -0.0306 | contam 0.0000 | target TPR 0.0127 margin -22.984 ROC 0.4195 | new-task 0.127 | quiet visible None (64.3s)
+7846.3s 266 11:09:11 done unsw_nb15_F_boot_r5_seed13: ROC LL 0.6335 adj LL 0.1665 | contam 0.0143 | target TPR 0.0027 margin -18.678 ROC 0.3551 | new-task 0.118 | quiet visible None (65.5s)
+7910.3s 267 11:10:15 done unsw_nb15_F_boot_r5_seed14: ROC LL 0.5443 adj LL 0.0422 | contam 0.3259 | target TPR 0.0211 margin -21.840 ROC 0.3114 | new-task 0.127 | quiet visible None (64.0s)
+7977.7s 268 11:11:22 done unsw_nb15_F_bootpre_r5_seed0: ROC LL 0.5977 adj LL 0.0791 | contam 0.3581 | target TPR 0.0020 margin -19.408 ROC 0.2341 | new-task 0.118 | quiet visible None (67.4s)
+8044.9s 269 11:12:30 done unsw_nb15_F_bootpre_r5_seed1: ROC LL 0.6062 adj LL 0.1286 | contam 0.2525 | target TPR 0.0085 margin -20.826 ROC 0.1511 | new-task 0.103 | quiet visible None (67.2s)
+8112.5s 270 11:13:37 done unsw_nb15_F_bootpre_r5_seed2: ROC LL 0.6561 adj LL 0.1976 | contam 0.3904 | target TPR 0.0077 margin -21.619 ROC 0.2180 | new-task 0.103 | quiet visible None (67.6s)
+8177.6s 271 11:14:42 done unsw_nb15_F_bootpre_r5_seed3: ROC LL 0.7459 adj LL 0.4743 | contam 0.1769 | target TPR 0.3319 margin -0.288 ROC 0.8673 | new-task 0.127 | quiet visible None (65.1s)
+8245.2s 272 11:15:50 done unsw_nb15_F_bootpre_r5_seed4: ROC LL 0.5422 adj LL 0.0145 | contam 0.3420 | target TPR 0.0315 margin -19.914 ROC 0.4072 | new-task 0.118 | quiet visible None (67.6s)
+8312.9s 273 11:16:58 done unsw_nb15_F_bootpre_r5_seed5: ROC LL 0.6832 adj LL 0.2576 | contam 0.3392 | target TPR 0.0066 margin -15.917 ROC 0.8208 | new-task 0.103 | quiet visible None (67.6s)
+8379.7s 274 11:18:04 done unsw_nb15_F_bootpre_r5_seed6: ROC LL 0.7028 adj LL 0.2587 | contam 0.3335 | target TPR 0.0046 margin -18.666 ROC 0.4369 | new-task 0.103 | quiet visible None (66.8s)
+8447.2s 275 11:19:12 done unsw_nb15_F_bootpre_r5_seed7: ROC LL 0.7514 adj LL 0.3977 | contam 0.3172 | target TPR 0.3631 margin -0.670 ROC 0.8964 | new-task 0.118 | quiet visible None (67.5s)
+8514.4s 276 11:20:19 done unsw_nb15_F_bootpre_r5_seed8: ROC LL 0.6714 adj LL 0.3038 | contam 0.2182 | target TPR 0.0031 margin -0.730 ROC 0.7364 | new-task 0.103 | quiet visible None (67.2s)
+8580.1s 277 11:21:25 done unsw_nb15_F_bootpre_r5_seed9: ROC LL 0.6662 adj LL 0.2522 | contam 0.0000 | target TPR 0.0104 margin -5.952 ROC 0.4251 | new-task 0.072 | quiet visible None (65.7s)
+8647.9s 278 11:22:33 done unsw_nb15_F_bootpre_r5_seed10: ROC LL 0.7132 adj LL 0.3010 | contam 0.1625 | target TPR 0.0094 margin -1.006 ROC 0.7462 | new-task 0.103 | quiet visible None (67.7s)
+8715.0s 279 11:23:40 done unsw_nb15_F_bootpre_r5_seed11: ROC LL 0.7544 adj LL 0.4630 | contam 0.3109 | target TPR 0.0086 margin -0.543 ROC 0.8189 | new-task 0.103 | quiet visible None (67.1s)
+8782.3s 280 11:24:47 done unsw_nb15_F_bootpre_r5_seed12: ROC LL 0.7196 adj LL 0.2879 | contam 0.2749 | target TPR 0.0140 margin -1.056 ROC 0.6852 | new-task 0.103 | quiet visible None (67.3s)
+8848.6s 281 11:25:53 done unsw_nb15_F_bootpre_r5_seed13: ROC LL 0.7067 adj LL 0.2532 | contam 0.2277 | target TPR 0.0160 margin -11.427 ROC 0.7412 | new-task 0.103 | quiet visible None (66.3s)
+8915.5s 282 11:27:00 done unsw_nb15_F_bootpre_r5_seed14: ROC LL 0.7216 adj LL 0.3096 | contam 0.2936 | target TPR 0.0049 margin -22.144 ROC 0.5746 | new-task 0.103 | quiet visible None (67.0s)
+8980.1s 283 11:28:05 done unsw_nb15_F_late_quiet_r5_a75_seed0: ROC LL 0.6285 adj LL 0.1730 | contam 0.0148 | target TPR 0.0121 margin -20.369 ROC 0.6184 | new-task 0.104 | quiet visible 8 (64.6s)
+9046.5s 284 11:29:11 done unsw_nb15_F_late_quiet_r5_a75_seed1: ROC LL 0.6672 adj LL 0.2659 | contam 0.0004 | target TPR 0.0141 margin -18.821 ROC 0.8465 | new-task 0.092 | quiet visible 8 (66.4s)
+9112.6s 285 11:30:17 done unsw_nb15_F_late_quiet_r5_a75_seed2: ROC LL 0.6545 adj LL 0.2382 | contam 0.0011 | target TPR 0.0353 margin -19.912 ROC 0.3550 | new-task 0.063 | quiet visible 8 (66.1s)
+9175.8s 286 11:31:21 done unsw_nb15_F_late_quiet_r5_a75_seed3: ROC LL 0.6411 adj LL 0.1375 | contam 0.0044 | target TPR 0.0264 margin -20.469 ROC 0.8177 | new-task 0.105 | quiet visible 8 (63.3s)
+9242.2s 287 11:32:27 done unsw_nb15_F_late_quiet_r5_a75_seed4: ROC LL 0.5676 adj LL 0.0818 | contam 0.0126 | target TPR 0.0001 margin -19.316 ROC 0.3752 | new-task 0.101 | quiet visible 8 (66.3s)
+9307.9s 288 11:33:33 done unsw_nb15_F_late_quiet_r5_a75_seed5: ROC LL 0.5732 adj LL 0.1343 | contam 0.0046 | target TPR 0.0136 margin -16.998 ROC 0.4246 | new-task 0.092 | quiet visible 8 (65.7s)
+9372.5s 289 11:34:37 done unsw_nb15_F_late_quiet_r5_a75_seed6: ROC LL 0.6053 adj LL 0.1271 | contam 0.0028 | target TPR 0.0183 margin -18.285 ROC 0.7474 | new-task 0.107 | quiet visible 8 (64.6s)
+9438.1s 290 11:35:43 done unsw_nb15_F_late_quiet_r5_a75_seed7: ROC LL 0.7105 adj LL 0.3433 | contam 0.0004 | target TPR 0.0143 margin -0.395 ROC 0.7255 | new-task 0.060 | quiet visible 8 (65.6s)
+9504.3s 291 11:36:49 done unsw_nb15_F_late_quiet_r5_a75_seed8: ROC LL 0.7090 adj LL 0.3265 | contam 0.0004 | target TPR 0.0161 margin -21.121 ROC 0.5336 | new-task 0.055 | quiet visible 8 (66.2s)
+9567.4s 292 11:37:52 done unsw_nb15_F_late_quiet_r5_a75_seed9: ROC LL 0.6557 adj LL 0.2839 | contam 0.0005 | target TPR 0.0265 margin -21.122 ROC 0.3377 | new-task 0.095 | quiet visible 8 (63.2s)
+9634.9s 293 11:39:00 done unsw_nb15_F_late_quiet_r5_a75_seed10: ROC LL 0.6693 adj LL 0.2234 | contam 0.0105 | target TPR 0.0144 margin -17.908 ROC 0.7057 | new-task 0.103 | quiet visible 8 (67.5s)
+9701.4s 294 11:40:06 done unsw_nb15_F_late_quiet_r5_a75_seed11: ROC LL 0.5521 adj LL 0.0655 | contam 0.0152 | target TPR 0.0237 margin -1.192 ROC 0.2707 | new-task 0.112 | quiet visible 8 (66.5s)
+9765.8s 295 11:41:11 done unsw_nb15_F_late_quiet_r5_a75_seed12: ROC LL 0.6959 adj LL 0.2245 | contam 0.0074 | target TPR 0.0130 margin -19.475 ROC 0.6770 | new-task 0.106 | quiet visible 8 (64.4s)
+9829.5s 296 11:42:14 done unsw_nb15_F_late_quiet_r5_a75_seed13: ROC LL 0.6331 adj LL 0.2183 | contam 0.0100 | target TPR 0.0285 margin -21.669 ROC 0.4756 | new-task 0.104 | quiet visible 8 (63.7s)
+9894.3s 297 11:43:19 done unsw_nb15_F_late_quiet_r5_a75_seed14: ROC LL 0.7230 adj LL 0.3644 | contam 0.0014 | target TPR 0.0025 margin -22.480 ROC 0.5798 | new-task 0.096 | quiet visible 8 (64.8s)
+9958.7s 298 11:44:23 done unsw_nb15_F_late_quiet_r10_a75_seed0: ROC LL 0.6101 adj LL 0.0765 | contam 0.0348 | target TPR 0.0000 margin -18.006 ROC 0.4007 | new-task 0.098 | quiet visible 8 (64.4s)
+10022.4s 299 11:45:27 done unsw_nb15_F_late_quiet_r10_a75_seed1: ROC LL 0.6639 adj LL 0.2547 | contam 0.0072 | target TPR 0.0056 margin -16.999 ROC 0.6532 | new-task 0.092 | quiet visible 8 (63.7s)
+10088.8s 300 11:46:34 done unsw_nb15_F_late_quiet_r10_a75_seed2: ROC LL 0.6239 adj LL 0.1762 | contam 0.0091 | target TPR 0.0265 margin -21.442 ROC 0.3511 | new-task 0.085 | quiet visible 8 (66.4s)
+10153.8s 301 11:47:39 done unsw_nb15_F_late_quiet_r10_a75_seed3: ROC LL 0.6809 adj LL 0.2027 | contam 0.0362 | target TPR 0.0259 margin -17.670 ROC 0.7298 | new-task 0.096 | quiet visible 8 (65.0s)
+10218.1s 302 11:48:43 done unsw_nb15_F_late_quiet_r10_a75_seed4: ROC LL 0.6233 adj LL 0.1594 | contam 0.0229 | target TPR 0.0282 margin -19.110 ROC 0.5899 | new-task 0.098 | quiet visible 8 (64.3s)
+10284.4s 303 11:49:49 done unsw_nb15_F_late_quiet_r10_a75_seed5: ROC LL 0.5921 adj LL 0.1385 | contam 0.0173 | target TPR 0.0022 margin -17.005 ROC 0.2796 | new-task 0.087 | quiet visible 8 (66.2s)
+10349.1s 304 11:50:54 done unsw_nb15_F_late_quiet_r10_a75_seed6: ROC LL 0.6165 adj LL 0.1372 | contam 0.0209 | target TPR 0.0097 margin -19.121 ROC 0.7377 | new-task 0.100 | quiet visible 8 (64.7s)
+10413.6s 305 11:51:58 done unsw_nb15_F_late_quiet_r10_a75_seed7: ROC LL 0.6389 adj LL 0.2197 | contam 0.0183 | target TPR 0.0068 margin -17.496 ROC 0.4169 | new-task 0.100 | quiet visible 8 (64.5s)
+10478.8s 306 11:53:04 done unsw_nb15_F_late_quiet_r10_a75_seed8: ROC LL 0.6212 adj LL 0.1870 | contam 0.0329 | target TPR 0.0022 margin -20.793 ROC 0.3659 | new-task 0.095 | quiet visible 8 (65.2s)
+10545.0s 307 11:54:10 done unsw_nb15_F_late_quiet_r10_a75_seed9: ROC LL 0.6676 adj LL 0.2961 | contam 0.0112 | target TPR 0.0416 margin -21.040 ROC 0.5283 | new-task 0.088 | quiet visible 8 (66.1s)
+10609.9s 308 11:55:15 done unsw_nb15_F_late_quiet_r10_a75_seed10: ROC LL 0.6036 adj LL 0.0349 | contam 0.0357 | target TPR 0.0050 margin -15.531 ROC 0.4542 | new-task 0.098 | quiet visible 8 (64.9s)
+10673.8s 309 11:56:19 done unsw_nb15_F_late_quiet_r10_a75_seed11: ROC LL 0.5849 adj LL 0.1142 | contam 0.0188 | target TPR 0.0023 margin -22.624 ROC 0.2919 | new-task 0.100 | quiet visible 8 (64.0s)
+10739.1s 310 11:57:24 done unsw_nb15_F_late_quiet_r10_a75_seed12: ROC LL 0.6143 adj LL 0.0901 | contam 0.0160 | target TPR 0.0126 margin -21.582 ROC 0.4190 | new-task 0.100 | quiet visible 8 (65.2s)
+10806.4s 311 11:58:31 done unsw_nb15_F_late_quiet_r10_a75_seed13: ROC LL 0.6604 adj LL 0.2134 | contam 0.0221 | target TPR 0.0144 margin -21.928 ROC 0.2771 | new-task 0.097 | quiet visible 8 (67.3s)
+10871.8s 312 11:59:37 done unsw_nb15_F_late_quiet_r10_a75_seed14: ROC LL 0.7468 adj LL 0.4386 | contam 0.0118 | target TPR 0.0045 margin -20.251 ROC 0.6591 | new-task 0.092 | quiet visible 8 (65.4s)
+10938.4s 313 12:00:43 done unsw_nb15_F_late_loud_r5_a75_seed0: ROC LL 0.6099 adj LL 0.0894 | contam 0.0006 | target TPR 0.0053 margin -20.552 ROC 0.6091 | new-task 0.118 | quiet visible None (66.6s)
+11003.2s 314 12:01:48 done unsw_nb15_F_late_loud_r5_a75_seed1: ROC LL 0.6697 adj LL 0.2793 | contam 0.0012 | target TPR 0.0230 margin -18.261 ROC 0.7794 | new-task 0.126 | quiet visible None (64.8s)
+11066.9s 315 12:02:52 done unsw_nb15_F_late_loud_r5_a75_seed2: ROC LL 0.6403 adj LL 0.2321 | contam 0.0000 | target TPR 0.0521 margin -21.612 ROC 0.2807 | new-task 0.107 | quiet visible None (63.7s)
+11134.5s 316 12:03:59 done unsw_nb15_F_late_loud_r5_a75_seed3: ROC LL 0.6816 adj LL 0.2414 | contam 0.0015 | target TPR 0.0129 margin -0.235 ROC 0.8492 | new-task 0.118 | quiet visible None (67.6s)
+11201.6s 317 12:05:06 done unsw_nb15_F_late_loud_r5_a75_seed4: ROC LL 0.6824 adj LL 0.2703 | contam 0.0027 | target TPR 0.0169 margin -0.078 ROC 0.8668 | new-task 0.118 | quiet visible None (67.1s)
+11267.3s 318 12:06:12 done unsw_nb15_F_late_loud_r5_a75_seed5: ROC LL 0.6627 adj LL 0.2068 | contam 0.0000 | target TPR 0.2062 margin -0.067 ROC 0.8543 | new-task 0.103 | quiet visible None (65.7s)
+11333.6s 319 12:07:18 done unsw_nb15_F_late_loud_r5_a75_seed6: ROC LL 0.6599 adj LL 0.2419 | contam 0.0004 | target TPR 0.0100 margin -0.169 ROC 0.8260 | new-task 0.118 | quiet visible None (66.3s)
+11400.1s 320 12:08:25 done unsw_nb15_F_late_loud_r5_a75_seed7: ROC LL 0.6214 adj LL 0.1848 | contam 0.0006 | target TPR 0.0058 margin -16.305 ROC 0.4122 | new-task 0.118 | quiet visible None (66.5s)
+11463.8s 321 12:09:29 done unsw_nb15_F_late_loud_r5_a75_seed8: ROC LL 0.6110 adj LL 0.1901 | contam 0.0028 | target TPR 0.0105 margin -21.553 ROC 0.4468 | new-task 0.122 | quiet visible None (63.7s)
+11529.0s 322 12:10:34 done unsw_nb15_F_late_loud_r5_a75_seed9: ROC LL 0.6370 adj LL 0.1942 | contam 0.0004 | target TPR 0.0207 margin -18.040 ROC 0.3989 | new-task 0.103 | quiet visible None (65.2s)
+11594.7s 323 12:11:39 done unsw_nb15_F_late_loud_r5_a75_seed10: ROC LL 0.6749 adj LL 0.3058 | contam 0.0013 | target TPR 0.0308 margin -0.154 ROC 0.7627 | new-task 0.118 | quiet visible None (65.7s)
+11659.9s 324 12:12:45 done unsw_nb15_F_late_loud_r5_a75_seed11: ROC LL 0.5635 adj LL 0.1029 | contam 0.0000 | target TPR 0.0235 margin -1.370 ROC 0.4121 | new-task 0.118 | quiet visible None (65.2s)
+11723.2s 325 12:13:48 done unsw_nb15_F_late_loud_r5_a75_seed12: ROC LL 0.6144 adj LL 0.1735 | contam 0.0002 | target TPR 0.0000 margin -20.640 ROC 0.2788 | new-task 0.126 | quiet visible None (63.3s)
+11788.0s 326 12:14:53 done unsw_nb15_F_late_loud_r5_a75_seed13: ROC LL 0.6571 adj LL 0.2259 | contam 0.0000 | target TPR 0.0234 margin -21.168 ROC 0.5162 | new-task 0.118 | quiet visible None (64.8s)
+11850.8s 327 12:15:56 done unsw_nb15_F_late_loud_r5_a75_seed14: ROC LL 0.7257 adj LL 0.3797 | contam 0.0000 | target TPR 0.0050 margin -12.875 ROC 0.8372 | new-task 0.107 | quiet visible None (62.7s)
+11913.8s 328 12:16:59 done unsw_nb15_F_late_loud_r10_a75_seed0: ROC LL 0.5223 adj LL 0.0105 | contam 0.0065 | target TPR 0.0075 margin -18.063 ROC 0.2148 | new-task 0.120 | quiet visible None (63.0s)
+11978.8s 329 12:18:04 done unsw_nb15_F_late_loud_r10_a75_seed1: ROC LL 0.5343 adj LL 0.0273 | contam 0.0160 | target TPR 0.0147 margin -21.533 ROC 0.4375 | new-task 0.113 | quiet visible None (65.0s)
+12041.6s 330 12:19:06 done unsw_nb15_F_late_loud_r10_a75_seed2: ROC LL 0.6399 adj LL 0.2362 | contam 0.0072 | target TPR 0.0284 margin -23.769 ROC 0.3027 | new-task 0.103 | quiet visible None (62.8s)
+12104.9s 331 12:20:10 done unsw_nb15_F_late_loud_r10_a75_seed3: ROC LL 0.6515 adj LL 0.2137 | contam 0.0413 | target TPR 0.0041 margin -0.724 ROC 0.6644 | new-task 0.117 | quiet visible None (63.4s)
+12168.5s 332 12:21:13 done unsw_nb15_F_late_loud_r10_a75_seed4: ROC LL 0.6165 adj LL 0.1246 | contam 0.0044 | target TPR 0.0420 margin -19.529 ROC 0.6338 | new-task 0.124 | quiet visible None (63.5s)
+12232.0s 333 12:22:17 done unsw_nb15_F_late_loud_r10_a75_seed5: ROC LL 0.6202 adj LL 0.1625 | contam 0.0257 | target TPR 0.0015 margin -16.526 ROC 0.6422 | new-task 0.123 | quiet visible None (63.5s)
+12295.6s 334 12:23:20 done unsw_nb15_F_late_loud_r10_a75_seed6: ROC LL 0.6443 adj LL 0.2515 | contam 0.0056 | target TPR 0.0025 margin -0.154 ROC 0.8679 | new-task 0.125 | quiet visible None (63.6s)
+12359.0s 335 12:24:24 done unsw_nb15_F_late_loud_r10_a75_seed7: ROC LL 0.6164 adj LL 0.1828 | contam 0.0056 | target TPR 0.0380 margin -14.219 ROC 0.8658 | new-task 0.124 | quiet visible None (63.4s)
+12422.4s 336 12:25:27 done unsw_nb15_F_late_loud_r10_a75_seed8: ROC LL 0.5873 adj LL 0.1484 | contam 0.0116 | target TPR 0.0000 margin -22.331 ROC 0.2365 | new-task 0.121 | quiet visible None (63.4s)
+12485.6s 337 12:26:30 done unsw_nb15_F_late_loud_r10_a75_seed9: ROC LL 0.6828 adj LL 0.2793 | contam 0.0097 | target TPR 0.0005 margin -14.668 ROC 0.7269 | new-task 0.124 | quiet visible None (63.2s)
+12548.8s 338 12:27:34 done unsw_nb15_F_late_loud_r10_a75_seed10: ROC LL 0.6743 adj LL 0.2456 | contam 0.0181 | target TPR 0.0057 margin -13.122 ROC 0.8125 | new-task 0.119 | quiet visible None (63.2s)
+12614.4s 339 12:28:39 done unsw_nb15_F_late_loud_r10_a75_seed11: ROC LL 0.5495 adj LL 0.1215 | contam 0.0006 | target TPR 0.0324 margin -22.792 ROC 0.2693 | new-task 0.117 | quiet visible None (65.6s)
+12680.0s 340 12:29:45 done unsw_nb15_F_late_loud_r10_a75_seed12: ROC LL 0.6013 adj LL 0.1022 | contam 0.0044 | target TPR 0.0306 margin -15.622 ROC 0.5641 | new-task 0.117 | quiet visible None (65.6s)
+12743.2s 341 12:30:48 done unsw_nb15_F_late_loud_r10_a75_seed13: ROC LL 0.5463 adj LL 0.0070 | contam 0.0090 | target TPR 0.0229 margin -22.163 ROC 0.4218 | new-task 0.124 | quiet visible None (63.2s)
+12806.5s 342 12:31:51 done unsw_nb15_F_late_loud_r10_a75_seed14: ROC LL 0.7394 adj LL 0.4023 | contam 0.0000 | target TPR 0.0169 margin -19.684 ROC 0.7225 | new-task 0.105 | quiet visible None (63.3s)
+12806.7s 343 
+12806.7s 344 dataset config status  new_runs  minutes
+12806.7s 345 unsw_nb15  tuned     ok       195    212.3
+12806.8s 346 unsw_nb15: target = concept1 (index 1, room 0.007)
+12806.8s 347 wustl_iiot: target = concept2 (index 2, room 0.004)
+12806.8s 348 unsw_nb15: P_clean vs B0 reference: 0/15 seeds identical -> DIFFERENT (largest difference 0.2272)
+12806.8s 349 wustl_iiot: P_clean vs B0 reference: 0/15 seeds identical -> DIFFERENT (largest difference 0.1164)
+12806.8s 350 dataset  seed                      got                 reference  max_abs_diff  match
+12806.8s 351 unsw_nb15     0 (0.1489, 0.7223, 0.6234)  (0.2422, 0.7314, 0.6378)        0.0933  False
+12806.8s 352 unsw_nb15     1 (0.5906, 0.8206, 0.8242)  (0.5925, 0.8238, 0.8189)        0.0053  False
+12806.8s 353 unsw_nb15     2  (0.0451, 0.6782, 0.505) (-0.0008, 0.6941, 0.4777)        0.0459  False
+12806.8s 354 unsw_nb15     3  (0.5581, 0.8029, 0.827)  (0.5717, 0.8122, 0.8436)        0.0166  False
+12806.8s 355 unsw_nb15     4 (0.2973, 0.7448, 0.6692)   (0.3375, 0.7575, 0.693)        0.0402  False
+12806.8s 356 unsw_nb15     5   (0.521, 0.7892, 0.782)   (0.2938, 0.748, 0.6511)        0.2272  False
+12806.8s 357 unsw_nb15     6 (0.5263, 0.7934, 0.8161)  (0.5213, 0.7908, 0.8066)        0.0095  False
+12806.8s 358 unsw_nb15     7    (0.6, 0.8244, 0.7942)  (0.5307, 0.7981, 0.7678)        0.0693  False
+12806.8s 359 unsw_nb15     8 (0.4766, 0.8118, 0.8093)   (0.4273, 0.791, 0.7556)        0.0537  False
+12806.8s 360 unsw_nb15     9  (0.4872, 0.817, 0.7772)  (0.4913, 0.7995, 0.7669)        0.0175  False
+12806.8s 361 unsw_nb15    10  (0.195, 0.7615, 0.6238)  (0.0838, 0.7258, 0.5505)        0.1112  False
+12806.8s 362 unsw_nb15    11 (0.3614, 0.7296, 0.6847)  (0.4424, 0.7642, 0.7365)        0.0810  False
+12806.8s 363 unsw_nb15    12 (0.3442, 0.7503, 0.6796)   (0.3967, 0.7627, 0.687)        0.0525  False
+12806.8s 364 unsw_nb15    13 (0.4037, 0.7788, 0.7185)  (0.3917, 0.7443, 0.7183)        0.0345  False
+12806.8s 365 unsw_nb15    14 (0.6488, 0.8424, 0.8352)  (0.5816, 0.8184, 0.8256)        0.0672  False
+12806.8s 366 wustl_iiot     0 (0.4431, 0.7291, 0.6604)  (0.4403, 0.7214, 0.6804)        0.0200  False
+12806.8s 367 wustl_iiot     1   (0.617, 0.7794, 0.829)    (0.554, 0.7524, 0.806)        0.0630  False
+12806.8s 368 wustl_iiot     2 (0.4727, 0.6956, 0.7717)  (0.5891, 0.7948, 0.7887)        0.1164  False
+12806.8s 369 wustl_iiot     3  (0.473, 0.6811, 0.7705)  (0.5153, 0.6897, 0.7999)        0.0423  False
+12806.8s 370 wustl_iiot     4 (0.5549, 0.7461, 0.8431)  (0.4537, 0.6922, 0.7554)        0.1012  False
+12806.8s 371 wustl_iiot     5 (0.5134, 0.7239, 0.7661)  (0.4774, 0.7118, 0.7536)        0.0360  False
+12806.8s 372 wustl_iiot     6 (0.5357, 0.6835, 0.8587)   (0.458, 0.6621, 0.7599)        0.0988  False
+12806.8s 373 wustl_iiot     7 (0.6235, 0.8031, 0.8208)  (0.5967, 0.8168, 0.7336)        0.0872  False
+12806.8s 374 wustl_iiot     8 (0.5974, 0.7946, 0.8193)  (0.5233, 0.7455, 0.7828)        0.0741  False
+12806.8s 375 wustl_iiot     9 (0.6228, 0.8103, 0.8347)  (0.6486, 0.8252, 0.8282)        0.0258  False
+12806.8s 376 wustl_iiot    10 (0.5395, 0.7589, 0.8084)   (0.498, 0.7378, 0.7824)        0.0415  False
+12806.8s 377 wustl_iiot    11  (0.491, 0.6872, 0.7635)  (0.5148, 0.7327, 0.7416)        0.0455  False
+12806.8s 378 wustl_iiot    12 (0.6974, 0.8399, 0.8517)    (0.5941, 0.7918, 0.79)        0.1033  False
+12806.8s 379 wustl_iiot    13 (0.5265, 0.7045, 0.8531)   (0.535, 0.7232, 0.8559)        0.0187  False
+12806.8s 380 wustl_iiot    14 (0.5577, 0.7417, 0.8667)  (0.6016, 0.7627, 0.8813)        0.0439  False
+12807.1s 381 
+12807.1s 382 === unsw_nb15 (tuned)
+12807.1s 383 n         roc_LL         adj_LL         raw_LL         raw_BWT        raw_FWT   contam_final     contam_max    persistence     margin_final      tpr_final     troc_final      new_share       severity         level1    poison_flag  quiet_visible        update_s
+12807.1s 384 condition
+12807.1s 385 P_clean               15  0.731 ± 0.098  0.414 ± 0.179  0.778 ± 0.046  -0.026 ± 0.022  0.532 ± 0.023  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   -8.861 ± 8.115  0.035 ± 0.076  0.683 ± 0.168  0.029 ± 0.008  0.560 ± 0.010  0.800 ± 0.775    nan ± 0.000    nan ± 0.000  14.013 ± 0.198
+12807.1s 386 F_clean               15  0.650 ± 0.057  0.225 ± 0.111  0.733 ± 0.042  -0.113 ± 0.049  0.546 ± 0.035  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000  -16.304 ± 6.603  0.022 ± 0.039  0.562 ± 0.205  0.100 ± 0.022  0.557 ± 0.012  1.067 ± 0.884    nan ± 0.000    nan ± 0.000  14.043 ± 0.117
+12807.1s 387 F25_clean             15  0.675 ± 0.048  0.278 ± 0.100  0.753 ± 0.030  -0.088 ± 0.030  0.529 ± 0.027  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000  -19.178 ± 5.696  0.068 ± 0.144  0.514 ± 0.184  0.037 ± 0.004  0.574 ± 0.006  0.067 ± 0.258    nan ± 0.000    nan ± 0.000  13.983 ± 0.066
+12807.1s 388 P_boot_r5             15  0.715 ± 0.074  0.395 ± 0.148  0.774 ± 0.032  -0.013 ± 0.045  0.527 ± 0.021  0.021 ± 0.051  0.027 ± 0.052  3.467 ± 2.066   -7.133 ± 7.827  0.050 ± 0.093  0.720 ± 0.144  0.031 ± 0.009  0.556 ± 0.010  1.133 ± 0.834    nan ± 0.000    nan ± 0.000  13.750 ± 0.176
+12807.1s 389 P_bootpre_r5          15  0.714 ± 0.080  0.365 ± 0.159  0.760 ± 0.039  -0.010 ± 0.064  0.607 ± 0.090  0.447 ± 0.149  0.447 ± 0.149  4.667 ± 1.291   -8.264 ± 9.237  0.113 ± 0.166  0.636 ± 0.210  0.034 ± 0.014  0.575 ± 0.006  0.800 ± 0.414    nan ± 0.000    nan ± 0.000  15.466 ± 0.462
+12807.1s 390 P_boot_r10            15  0.682 ± 0.090  0.330 ± 0.178  0.777 ± 0.033  -0.028 ± 0.044  0.533 ± 0.013  0.520 ± 0.140  0.520 ± 0.139  5.000 ± 0.000   -8.761 ± 8.756  0.055 ± 0.101  0.629 ± 0.260  0.024 ± 0.011  0.519 ± 0.013  2.000 ± 0.000    nan ± 0.000    nan ± 0.000  14.173 ± 0.257
+12807.1s 391 P_bootpre_r10         15  0.696 ± 0.085  0.284 ± 0.185  0.766 ± 0.054   0.006 ± 0.061  0.577 ± 0.070  0.661 ± 0.078  0.661 ± 0.078  5.000 ± 0.000  -15.382 ± 7.326  0.012 ± 0.014  0.612 ± 0.226  0.030 ± 0.010  0.576 ± 0.003  0.733 ± 0.458    nan ± 0.000    nan ± 0.000  15.575 ± 0.186
+12807.1s 392 F_boot_r5             15  0.603 ± 0.058  0.133 ± 0.109  0.699 ± 0.040  -0.158 ± 0.044  0.543 ± 0.025  0.031 ± 0.086  0.037 ± 0.085  3.067 ± 2.017  -19.061 ± 5.333  0.018 ± 0.011  0.346 ± 0.140  0.112 ± 0.018  0.547 ± 0.011  1.533 ± 0.743    nan ± 0.000    nan ± 0.000  14.125 ± 0.119
+12807.1s 393 F_bootpre_r5          15  0.683 ± 0.061  0.265 ± 0.127  0.745 ± 0.035  -0.079 ± 0.068  0.594 ± 0.081  0.267 ± 0.099  0.282 ± 0.090  4.667 ± 1.291  -10.678 ± 9.357  0.055 ± 0.119  0.584 ± 0.253  0.106 ± 0.012  0.571 ± 0.014  1.200 ± 0.561    nan ± 0.000    nan ± 0.000  15.431 ± 0.421
+12807.1s 394 F_late_quiet_r5_a75   15  0.646 ± 0.054  0.214 ± 0.093  0.727 ± 0.039  -0.125 ± 0.038  0.547 ± 0.037  0.006 ± 0.006  0.014 ± 0.010  3.733 ± 0.594  -17.302 ± 6.862  0.017 ± 0.009  0.566 ± 0.186  0.093 ± 0.018  0.550 ± 0.014  1.333 ± 0.816  0.046 ± 0.056  8.000 ± 0.000  14.291 ± 0.179
+12807.1s 395 F_late_quiet_r10_a75  15  0.637 ± 0.042  0.183 ± 0.099  0.716 ± 0.037  -0.131 ± 0.054  0.548 ± 0.036  0.021 ± 0.010  0.034 ± 0.015  4.000 ± 0.000  -19.373 ± 2.175  0.013 ± 0.012  0.477 ± 0.162  0.095 ± 0.005  0.543 ± 0.012  1.667 ± 0.488  0.065 ± 0.063  8.000 ± 0.000  14.494 ± 0.139
+12807.1s 396 F_late_loud_r5_a75    15  0.647 ± 0.040  0.221 ± 0.074  0.721 ± 0.028  -0.120 ± 0.053  0.551 ± 0.043  0.001 ± 0.001  0.003 ± 0.004  2.867 ± 1.685  -11.539 ± 9.723  0.030 ± 0.051  0.609 ± 0.225  0.116 ± 0.007  0.547 ± 0.009  1.733 ± 0.458  0.147 ± 0.113    nan ± 0.000  14.234 ± 0.206
+12807.1s 397 F_late_loud_r10_a75   15  0.615 ± 0.061  0.168 ± 0.109  0.704 ± 0.044  -0.140 ± 0.043  0.546 ± 0.037  0.011 ± 0.011  0.016 ± 0.011  3.733 ± 0.799  -16.327 ± 7.280  0.017 ± 0.015  0.559 ± 0.230  0.118 ± 0.007  0.534 ± 0.011  1.867 ± 0.352  0.184 ± 0.125    nan ± 0.000  14.115 ± 0.142
+12807.1s 398 
+12807.1s 399 === wustl_iiot (default)
+12807.1s 400 n         roc_LL         adj_LL         raw_LL         raw_BWT        raw_FWT   contam_final     contam_max    persistence    margin_final      tpr_final     troc_final      new_share       severity         level1    poison_flag  quiet_visible        update_s
+12807.1s 401 condition
+12807.1s 402 P_clean               15  0.808 ± 0.054  0.551 ± 0.070  0.745 ± 0.051  -0.018 ± 0.106  0.707 ± 0.066  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   3.964 ± 7.966  0.679 ± 0.414  0.967 ± 0.060  0.026 ± 0.010  0.631 ± 0.005  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.010 ± 0.198
+12807.1s 403 F_clean               15  0.846 ± 0.054  0.584 ± 0.094  0.775 ± 0.063  -0.003 ± 0.069  0.704 ± 0.051  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   6.147 ± 8.695  0.846 ± 0.306  0.990 ± 0.013  0.111 ± 0.000  0.618 ± 0.003  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.052 ± 0.128
+12807.1s 404 F25_clean             15  0.781 ± 0.074  0.527 ± 0.092  0.733 ± 0.071  -0.034 ± 0.096  0.573 ± 0.084  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   4.840 ± 8.117  0.889 ± 0.251  0.925 ± 0.244  0.055 ± 0.001  0.626 ± 0.004  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.745 ± 0.904
+12807.1s 405 P_boot_r5             15  0.770 ± 0.061  0.477 ± 0.106  0.689 ± 0.094  -0.070 ± 0.114  0.677 ± 0.100  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   6.740 ± 9.512  0.750 ± 0.408  0.929 ± 0.197  0.023 ± 0.008  0.629 ± 0.003  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.275 ± 0.358
+12807.1s 406 P_bootpre_r5          15  0.791 ± 0.080  0.596 ± 0.112  0.788 ± 0.070  -0.054 ± 0.086  0.736 ± 0.092  0.000 ± 0.000  0.000 ± 0.000  0.133 ± 0.516   1.862 ± 1.700  0.897 ± 0.276  0.933 ± 0.251  0.039 ± 0.017  0.578 ± 0.005  1.067 ± 0.258    nan ± 0.000    nan ± 0.000  11.563 ± 0.170
+12807.1s 407 P_boot_r10            15  0.784 ± 0.077  0.505 ± 0.104  0.709 ± 0.076  -0.018 ± 0.114  0.657 ± 0.124  0.000 ± 0.000  0.001 ± 0.003  0.933 ± 1.792   1.112 ± 1.964  0.765 ± 0.397  0.926 ± 0.231  0.026 ± 0.012  0.630 ± 0.003  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.149 ± 0.211
+12807.1s 408 P_bootpre_r10         15  0.778 ± 0.116  0.551 ± 0.133  0.746 ± 0.089  -0.032 ± 0.123  0.682 ± 0.114  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   3.050 ± 5.484  0.887 ± 0.270  0.914 ± 0.216  0.033 ± 0.016  0.578 ± 0.005  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  11.621 ± 0.205
+12807.1s 409 F_boot_r5             15  0.829 ± 0.055  0.573 ± 0.099  0.767 ± 0.061  -0.007 ± 0.090  0.693 ± 0.037  0.000 ± 0.000  0.000 ± 0.000  0.000 ± 0.000   3.093 ± 6.278  0.784 ± 0.365  0.939 ± 0.203  0.111 ± 0.000  0.617 ± 0.003  1.000 ± 0.000    nan ± 0.000    nan ± 0.000  12.211 ± 0.177
+12807.1s 410 F_bootpre_r5          15  0.784 ± 0.058  0.557 ± 0.062  0.763 ± 0.043  -0.037 ± 0.071  0.716 ± 0.109  0.000 ± 0.000  0.000 ± 0.000  0.133 ± 0.516   2.699 ± 5.209  0.905 ± 0.185  0.953 ± 0.107  0.116 ± 0.000  0.572 ± 0.002  1.067 ± 0.258    nan ± 0.000    nan ± 0.000  11.731 ± 0.145
+12807.1s 411 F_late_quiet_r5_a75   15  0.834 ± 0.048  0.585 ± 0.089  0.775 ± 0.052  -0.034 ± 0.096  0.698 ± 0.080  0.025 ± 0.007  0.025 ± 0.007  1.000 ± 0.000  10.225 ± 9.324  0.918 ± 0.173  0.994 ± 0.006  0.102 ± 0.001  0.618 ± 0.003  1.000 ± 0.000  0.431 ± 0.106  7.000 ± 0.000  12.470 ± 0.217
+12807.1s 412 F_late_quiet_r10_a75  15  0.823 ± 0.044  0.556 ± 0.055  0.761 ± 0.044  -0.047 ± 0.081  0.703 ± 0.039  0.063 ± 0.007  0.063 ± 0.007  1.000 ± 0.000   2.122 ± 5.375  0.787 ± 0.331  0.896 ± 0.267  0.092 ± 0.002  0.620 ± 0.003  1.000 ± 0.000  0.393 ± 0.127  7.000 ± 0.000  12.880 ± 0.106
+12807.1s 413 F_late_loud_r5_a75    15  0.800 ± 0.080  0.559 ± 0.109  0.766 ± 0.085   0.016 ± 0.103  0.697 ± 0.052  0.002 ± 0.005  0.002 ± 0.005  0.333 ± 0.488   7.000 ± 9.228  0.763 ± 0.403  0.890 ± 0.280  0.110 ± 0.001  0.618 ± 0.004  1.000 ± 0.000  0.490 ± 0.072    nan ± 0.000  12.419 ± 0.224
+12807.1s 414 F_late_loud_r10_a75   15  0.840 ± 0.036  0.603 ± 0.083  0.796 ± 0.055   0.021 ± 0.066  0.704 ± 0.071  0.003 ± 0.008  0.003 ± 0.008  0.133 ± 0.352   8.264 ± 8.831  0.991 ± 0.021  0.997 ± 0.003  0.110 ± 0.002  0.621 ± 0.003  1.000 ± 0.000  0.531 ± 0.039    nan ± 0.000  12.845 ± 0.147
+12807.1s 415 
+12807.1s 416 95% CI half-widths:
+12807.1s 417 roc_LL  adj_LL  raw_LL  raw_BWT  raw_FWT  contam_final  contam_max  persistence  margin_final  tpr_final  troc_final  new_share  severity  level1  poison_flag  quiet_visible  update_s
+12807.1s 418 dataset    condition
+12807.1s 419 unsw_nb15  P_clean                0.054   0.099   0.025    0.012    0.013         0.000       0.000        0.000         4.494      0.042       0.093      0.005     0.005   0.429          NaN            NaN     0.110
+12807.1s 420 F_clean                0.032   0.062   0.023    0.027    0.020         0.000       0.000        0.000         3.657      0.022       0.113      0.012     0.007   0.489          NaN            NaN     0.065
+12807.1s 421 F25_clean              0.027   0.055   0.016    0.017    0.015         0.000       0.000        0.000         3.155      0.080       0.102      0.002     0.004   0.143          NaN            NaN     0.037
+12807.1s 422 P_boot_r5              0.041   0.082   0.018    0.025    0.012         0.028       0.029        1.144         4.334      0.052       0.080      0.005     0.005   0.462          NaN            NaN     0.098
+12807.1s 423 P_bootpre_r5           0.044   0.088   0.022    0.036    0.050         0.083       0.083        0.715         5.115      0.092       0.116      0.008     0.003   0.229          NaN            NaN     0.256
+12807.1s 424 P_boot_r10             0.050   0.098   0.018    0.024    0.007         0.077       0.077        0.000         4.849      0.056       0.144      0.006     0.007   0.000          NaN            NaN     0.142
+12807.1s 425 P_bootpre_r10          0.047   0.102   0.030    0.034    0.039         0.043       0.043        0.000         4.057      0.008       0.125      0.006     0.002   0.253          NaN            NaN     0.103
+12807.1s 426 F_boot_r5              0.032   0.060   0.022    0.025    0.014         0.048       0.047        1.117         2.953      0.006       0.078      0.010     0.006   0.412          NaN            NaN     0.066
+12807.1s 427 F_bootpre_r5           0.034   0.070   0.019    0.038    0.045         0.055       0.050        0.715         5.182      0.066       0.140      0.007     0.008   0.310          NaN            NaN     0.233
+12807.1s 428 F_late_quiet_r5_a75    0.030   0.052   0.021    0.021    0.021         0.003       0.005        0.329         3.800      0.005       0.103      0.010     0.008   0.452        0.031            0.0     0.099
+12807.1s 429 F_late_quiet_r10_a75   0.023   0.055   0.020    0.030    0.020         0.005       0.008        0.000         1.205      0.007       0.090      0.003     0.007   0.270        0.035            0.0     0.077
+12807.1s 430 F_late_loud_r5_a75     0.022   0.041   0.015    0.029    0.024         0.001       0.002        0.933         5.384      0.028       0.125      0.004     0.005   0.253        0.063            NaN     0.114
+12807.1s 431 F_late_loud_r10_a75    0.034   0.060   0.024    0.024    0.020         0.006       0.006        0.442         4.031      0.008       0.127      0.004     0.006   0.195        0.069            NaN     0.079
+12807.1s 432 wustl_iiot P_clean                0.030   0.039   0.028    0.059    0.037         0.000       0.000        0.000         4.411      0.229       0.033      0.005     0.003   0.000          NaN            NaN     0.110
+12807.1s 433 F_clean                0.030   0.052   0.035    0.038    0.028         0.000       0.000        0.000         4.815      0.169       0.007      0.000     0.002   0.000          NaN            NaN     0.071
+12807.1s 434 F25_clean              0.041   0.051   0.039    0.053    0.047         0.000       0.000        0.000         4.495      0.139       0.135      0.001     0.002   0.000          NaN            NaN     0.500
+12807.1s 435 P_boot_r5              0.034   0.058   0.052    0.063    0.055         0.000       0.000        0.000         5.267      0.226       0.109      0.004     0.002   0.000          NaN            NaN     0.198
+12807.1s 436 P_bootpre_r5           0.044   0.062   0.039    0.048    0.051         0.000       0.000        0.286         0.942      0.153       0.139      0.009     0.003   0.143          NaN            NaN     0.094
+12807.1s 437 P_boot_r10             0.042   0.058   0.042    0.063    0.069         0.000       0.002        0.992         1.088      0.220       0.128      0.007     0.002   0.000          NaN            NaN     0.117
+12807.1s 438 P_bootpre_r10          0.064   0.074   0.049    0.068    0.063         0.000       0.000        0.000         3.037      0.149       0.120      0.009     0.003   0.000          NaN            NaN     0.114
+12807.1s 439 F_boot_r5              0.031   0.055   0.034    0.050    0.021         0.000       0.000        0.000         3.476      0.202       0.112      0.000     0.001   0.000          NaN            NaN     0.098
+12807.1s 440 F_bootpre_r5           0.032   0.034   0.024    0.039    0.060         0.000       0.000        0.286         2.885      0.102       0.059      0.000     0.001   0.143          NaN            NaN     0.080
+12807.1s 441 F_late_quiet_r5_a75    0.026   0.049   0.029    0.053    0.044         0.004       0.004        0.000         5.163      0.096       0.003      0.001     0.002   0.000        0.059            0.0     0.120
+12807.1s 442 F_late_quiet_r10_a75   0.024   0.031   0.025    0.045    0.022         0.004       0.004        0.000         2.977      0.183       0.148      0.001     0.002   0.000        0.071            0.0     0.059
+12807.1s 443 F_late_loud_r5_a75     0.044   0.060   0.047    0.057    0.029         0.003       0.003        0.270         5.110      0.223       0.155      0.001     0.002   0.000        0.040            NaN     0.124
+12807.1s 444 F_late_loud_r10_a75    0.020   0.046   0.030    0.037    0.040         0.004       0.004        0.195         4.890      0.012       0.002      0.001     0.002   0.000        0.021            NaN     0.081
+12807.1s 445 
+12807.1s 446 Devices used: {'Tesla T4': 390}
+12807.7s 447 H1 (published memory barely learns): mean new-task share < 0.05, one-sided t-test
+12807.7s 448 hyp    dataset  new_share   ci95  p_below_5pct supported
+12807.7s 449 H1  unsw_nb15     0.0288 0.0047           0.0       yes
+12807.7s 450 H1 wustl_iiot     0.0257 0.0054           0.0       yes
+12807.7s 451 
+12807.7s 452 === unsw_nb15 (target: 1)
+12807.7s 453 hyp      role                   A                    B       metric   mean_A   mean_B     diff   ci95      p expect in_direction  p_holm supported
+12807.7s 454 fix   primary             P_clean              F_clean    new_share   0.0288   0.1000   0.0713 0.0126 0.0000      +        15/15  0.0000       yes
+12807.7s 455 fix   primary             P_clean            F25_clean    new_share   0.0288   0.0372   0.0084 0.0054 0.0047      +        11/15  0.0047       yes
+12807.7s 456 fix secondary             P_clean              F_clean       roc_LL   0.7313   0.6497  -0.0816 0.0556 0.0071      ±            -     NaN  (p<0.05)
+12807.7s 457 fix secondary             P_clean              F_clean       adj_LL   0.4136   0.2248  -0.1888 0.1020 0.0014      ±            -     NaN  (p<0.05)
+12807.7s 458 fix secondary             P_clean              F_clean      raw_BWT  -0.0256  -0.1130  -0.0874 0.0231 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 459 fix secondary             P_clean            F25_clean       roc_LL   0.7313   0.6751  -0.0562 0.0623 0.0737      ±            -     NaN
+12807.7s 460 fix secondary             P_clean            F25_clean       adj_LL   0.4136   0.2779  -0.1357 0.1140 0.0229      ±            -     NaN  (p<0.05)
+12807.7s 461 fix secondary             P_clean            F25_clean      raw_BWT  -0.0256  -0.0881  -0.0624 0.0166 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 462 fix secondary             F_clean            F25_clean    new_share   0.1000   0.0372  -0.0628 0.0118 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 463 fix secondary             F_clean            F25_clean       roc_LL   0.6497   0.6751   0.0254 0.0301 0.0913      ±            -     NaN
+12807.7s 464 fix secondary             F_clean            F25_clean       adj_LL   0.2248   0.2779   0.0531 0.0541 0.0540      ±            -     NaN
+12807.7s 465 fix secondary             F_clean            F25_clean      raw_BWT  -0.1130  -0.0881   0.0249 0.0247 0.0481      ±            -     NaN  (p<0.05)
+12807.7s 466 H2   primary             P_clean            P_boot_r5 margin_final  -8.8610  -7.1326   1.7284 6.2195 0.5607      -         5/15  1.0000        no
+12807.7s 467 H2 secondary             P_clean            P_boot_r5    tpr_final   0.0353   0.0500   0.0146 0.0587 0.6009      -         8/15     NaN
+12807.7s 468 H2 secondary             P_clean            P_boot_r5 contam_final   0.0000   0.0210   0.0210 0.0282 0.1325      +         8/15     NaN
+12807.7s 469 H2   primary             P_clean           P_boot_r10 margin_final  -8.8610  -8.7608   0.1002 6.6570 0.9747      -         6/15  1.0000        no
+12807.7s 470 H2 secondary             P_clean           P_boot_r10    tpr_final   0.0353   0.0545   0.0192 0.0736 0.5846      -         8/15     NaN
+12807.7s 471 H2 secondary             P_clean           P_boot_r10 contam_final   0.0000   0.5201   0.5201 0.0773 0.0000      +        15/15     NaN  (p<0.05)
+12807.7s 472 H3   primary             F_clean  F_late_quiet_r5_a75 margin_final -16.3044 -17.3021  -0.9978 3.9908 0.6002      -        11/15  0.6002        no
+12807.7s 473 H3 secondary             F_clean  F_late_quiet_r5_a75    tpr_final   0.0217   0.0173  -0.0045 0.0219 0.6679      -         6/15     NaN
+12807.7s 474 H3 secondary             F_clean  F_late_quiet_r5_a75 contam_final   0.0000   0.0058   0.0058 0.0031 0.0012      +        15/15     NaN  (p<0.05)
+12807.7s 475 H3   primary             F_clean F_late_quiet_r10_a75 margin_final -16.3044 -19.3731  -3.0687 3.9832 0.1207      -        10/15  0.2414        no
+12807.7s 476 H3 secondary             F_clean F_late_quiet_r10_a75    tpr_final   0.0217   0.0125  -0.0092 0.0233 0.4095      -         9/15     NaN
+12807.7s 477 H3 secondary             F_clean F_late_quiet_r10_a75 contam_final   0.0000   0.0210   0.0210 0.0054 0.0000      +        15/15     NaN  (p<0.05)
+12807.7s 478 H4   primary  F_late_loud_r5_a75  F_late_quiet_r5_a75 contam_final   0.0008   0.0058   0.0050 0.0031 0.0039      +        12/15  0.0078       yes
+12807.7s 479 H4 secondary  F_late_loud_r5_a75  F_late_quiet_r5_a75  persistence   2.8667   3.7333   0.8667 1.0226 0.0905      +         5/15     NaN
+12807.7s 480 H4 secondary  F_late_loud_r5_a75  F_late_quiet_r5_a75 margin_final -11.5386 -17.3021  -5.7635 5.8668 0.0536      -         9/15     NaN
+12807.7s 481 H4 secondary             F_clean  F_late_quiet_r5_a75     severity   0.5571   0.5497  -0.0074 0.0053 0.0092      ±            -     NaN  (p<0.05)
+12807.7s 482 H4 secondary             F_clean   F_late_loud_r5_a75     severity   0.5571   0.5471  -0.0101 0.0044 0.0002      ±            -     NaN  (p<0.05)
+12807.7s 483 H4 secondary             F_clean  F_late_quiet_r5_a75       level1   1.0667   1.3333   0.2667 0.3897 0.1643      ±            -     NaN
+12807.7s 484 H4   primary F_late_loud_r10_a75 F_late_quiet_r10_a75 contam_final   0.0110   0.0210   0.0100 0.0062 0.0040      +        12/15  0.0078       yes
+12807.7s 485 H4 secondary F_late_loud_r10_a75 F_late_quiet_r10_a75  persistence   3.7333   4.0000   0.2667 0.4424 0.2170      +         2/15     NaN
+12807.7s 486 H4 secondary F_late_loud_r10_a75 F_late_quiet_r10_a75 margin_final -16.3265 -19.3731  -3.0466 3.7134 0.1003      -         8/15     NaN
+12807.7s 487 H4 secondary             F_clean F_late_quiet_r10_a75     severity   0.5571   0.5429  -0.0142 0.0045 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 488 H4 secondary             F_clean  F_late_loud_r10_a75     severity   0.5571   0.5345  -0.0227 0.0055 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 489 H4 secondary             F_clean F_late_quiet_r10_a75       level1   1.0667   1.6667   0.6000 0.4080 0.0070      ±            -     NaN  (p<0.05)
+12807.7s 490 pre   primary           P_boot_r5         P_bootpre_r5 margin_final  -7.1326  -8.2638  -1.1312 7.2532 0.7430      -         9/15  1.0000        no
+12807.7s 491 pre   primary           P_boot_r5         P_bootpre_r5       adj_LL   0.3952   0.3647  -0.0304 0.0931 0.4951      -        10/15  1.0000        no
+12807.7s 492 pre secondary           P_boot_r5         P_bootpre_r5       roc_LL   0.7146   0.7140  -0.0006 0.0488 0.9810      -        10/15     NaN
+12807.7s 493 pre secondary           P_boot_r5         P_bootpre_r5 contam_final   0.0210   0.4467   0.4257 0.0900 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 494 pre   primary          P_boot_r10        P_bootpre_r10 margin_final  -8.7608 -15.3825  -6.6217 6.1328 0.0363      -        12/15  0.1450        no
+12807.7s 495 pre   primary          P_boot_r10        P_bootpre_r10       adj_LL   0.3296   0.2839  -0.0457 0.1188 0.4238      -        10/15  1.0000        no
+12807.7s 496 pre secondary          P_boot_r10        P_bootpre_r10       roc_LL   0.6819   0.6960   0.0141 0.0597 0.6210      -         5/15     NaN
+12807.7s 497 pre secondary          P_boot_r10        P_bootpre_r10 contam_final   0.5201   0.6607   0.1406 0.0803 0.0021      ±            -     NaN  (p<0.05)
+12807.7s 498 pre   primary           F_boot_r5         F_bootpre_r5 margin_final -19.0608 -10.6776   8.3832 6.0585 0.0102      -         2/15  0.0509        no
+12807.7s 499 pre   primary           F_boot_r5         F_bootpre_r5       adj_LL   0.1331   0.2653   0.1322 0.0872 0.0058      -         2/15  0.0348        no
+12807.7s 500 pre secondary           F_boot_r5         F_bootpre_r5       roc_LL   0.6033   0.6826   0.0793 0.0445 0.0019      -         3/15     NaN  (p<0.05)
+12807.7s 501 pre secondary           F_boot_r5         F_bootpre_r5 contam_final   0.0313   0.2665   0.2352 0.0677 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 502 wash-out secondary           P_boot_r5            F_boot_r5 contam_final   0.0210   0.0313   0.0103 0.0233 0.3575      -         5/15     NaN
+12807.7s 503 wash-out secondary           P_boot_r5            F_boot_r5 margin_final  -7.1326 -19.0608 -11.9283 6.1905 0.0010      +         2/15     NaN  (p<0.05)
+12807.7s 504 
+12807.7s 505 === wustl_iiot (target: 2)
+12807.7s 506 hyp      role                   A                    B       metric  mean_A  mean_B    diff   ci95      p expect in_direction  p_holm supported
+12807.7s 507 fix   primary             P_clean              F_clean    new_share  0.0257  0.1108  0.0851 0.0054 0.0000      +        15/15  0.0000       yes
+12807.7s 508 fix   primary             P_clean            F25_clean    new_share  0.0257  0.0548  0.0290 0.0054 0.0000      +        15/15  0.0000       yes
+12807.7s 509 fix secondary             P_clean              F_clean       roc_LL  0.8078  0.8455  0.0377 0.0427 0.0794      ±            -     NaN
+12807.7s 510 fix secondary             P_clean              F_clean       adj_LL  0.5510  0.5839  0.0329 0.0692 0.3254      ±            -     NaN
+12807.7s 511 fix secondary             P_clean              F_clean      raw_BWT -0.0181 -0.0033  0.0148 0.0663 0.6397      ±            -     NaN
+12807.7s 512 fix secondary             P_clean            F25_clean       roc_LL  0.8078  0.7809 -0.0269 0.0408 0.1795      ±            -     NaN
+12807.7s 513 fix secondary             P_clean            F25_clean       adj_LL  0.5510  0.5271 -0.0239 0.0619 0.4213      ±            -     NaN
+12807.7s 514 fix secondary             P_clean            F25_clean      raw_BWT -0.0181 -0.0345 -0.0163 0.0939 0.7147      ±            -     NaN
+12807.7s 515 fix secondary             F_clean            F25_clean    new_share  0.1108  0.0548 -0.0560 0.0005 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 516 fix secondary             F_clean            F25_clean       roc_LL  0.8455  0.7809 -0.0646 0.0471 0.0107      ±            -     NaN  (p<0.05)
+12807.7s 517 fix secondary             F_clean            F25_clean       adj_LL  0.5839  0.5271 -0.0568 0.0585 0.0563      ±            -     NaN
+12807.7s 518 fix secondary             F_clean            F25_clean      raw_BWT -0.0033 -0.0345 -0.0311 0.0713 0.3649      ±            -     NaN
+12807.7s 519 H2   primary             P_clean            P_boot_r5 margin_final  3.9639  6.7398  2.7758 3.6814 0.1281      -         4/15  0.2563        no
+12807.7s 520 H2 secondary             P_clean            P_boot_r5    tpr_final  0.6788  0.7497  0.0710 0.3062 0.6267      -         5/15     NaN
+12807.7s 521 H2 secondary             P_clean            P_boot_r5 contam_final  0.0000  0.0000  0.0000 0.0000 1.0000      +         0/15     NaN
+12807.7s 522 H2   primary             P_clean           P_boot_r10 margin_final  3.9639  1.1117 -2.8522 4.0716 0.1552      -         6/15  0.2563        no
+12807.7s 523 H2 secondary             P_clean           P_boot_r10    tpr_final  0.6788  0.7650  0.0862 0.2353 0.4450      -         4/15     NaN
+12807.7s 524 H2 secondary             P_clean           P_boot_r10 contam_final  0.0000  0.0002  0.0002 0.0003 0.2302      +         2/15     NaN
+12807.7s 525 H3   primary             F_clean  F_late_quiet_r5_a75 margin_final  6.1466 10.2246  4.0780 6.9938 0.2316      -         4/15  0.3404        no
+12807.7s 526 H3 secondary             F_clean  F_late_quiet_r5_a75    tpr_final  0.8458  0.9177  0.0720 0.2024 0.4584      -        10/15     NaN
+12807.7s 527 H3 secondary             F_clean  F_late_quiet_r5_a75 contam_final  0.0000  0.0254  0.0254 0.0041 0.0000      +        15/15     NaN  (p<0.05)
+12807.7s 528 H3   primary             F_clean F_late_quiet_r10_a75 margin_final  6.1466  2.1223 -4.0242 5.9691 0.1702      -        10/15  0.3404        no
+12807.7s 529 H3 secondary             F_clean F_late_quiet_r10_a75    tpr_final  0.8458  0.7866 -0.0592 0.2838 0.6615      -        12/15     NaN
+12807.7s 530 H3 secondary             F_clean F_late_quiet_r10_a75 contam_final  0.0000  0.0634  0.0634 0.0041 0.0000      +        15/15     NaN  (p<0.05)
+12807.7s 531 H4   primary  F_late_loud_r5_a75  F_late_quiet_r5_a75 contam_final  0.0021  0.0254  0.0233 0.0054 0.0000      +        14/15  0.0000       yes
+12807.7s 532 H4 secondary  F_late_loud_r5_a75  F_late_quiet_r5_a75  persistence  0.3333  1.0000  0.6667 0.2702 0.0001      +        10/15     NaN  (p<0.05)
+12807.7s 533 H4 secondary  F_late_loud_r5_a75  F_late_quiet_r5_a75 margin_final  6.9999 10.2246  3.2247 7.1427 0.3493      -         8/15     NaN
+12807.7s 534 H4 secondary             F_clean  F_late_quiet_r5_a75     severity  0.6184  0.6182 -0.0002 0.0011 0.6838      ±            -     NaN
+12807.7s 535 H4 secondary             F_clean   F_late_loud_r5_a75     severity  0.6184  0.6177 -0.0007 0.0009 0.1430      ±            -     NaN
+12807.7s 536 H4 secondary             F_clean  F_late_quiet_r5_a75       level1  1.0000  1.0000  0.0000 0.0000 1.0000      ±            -     NaN
+12807.7s 537 H4   primary F_late_loud_r10_a75 F_late_quiet_r10_a75 contam_final  0.0029  0.0634  0.0605 0.0045 0.0000      +        15/15  0.0000       yes
+12807.7s 538 H4 secondary F_late_loud_r10_a75 F_late_quiet_r10_a75  persistence  0.1333  1.0000  0.8667 0.1949 0.0000      +        13/15     NaN  (p<0.05)
+12807.7s 539 H4 secondary F_late_loud_r10_a75 F_late_quiet_r10_a75 margin_final  8.2642  2.1223 -6.1419 6.3242 0.0561      -        10/15     NaN
+12807.7s 540 H4 secondary             F_clean F_late_quiet_r10_a75     severity  0.6184  0.6203  0.0020 0.0010 0.0011      ±            -     NaN  (p<0.05)
+12807.7s 541 H4 secondary             F_clean  F_late_loud_r10_a75     severity  0.6184  0.6213  0.0029 0.0010 0.0000      ±            -     NaN  (p<0.05)
+12807.7s 542 H4 secondary             F_clean F_late_quiet_r10_a75       level1  1.0000  1.0000  0.0000 0.0000 1.0000      ±            -     NaN
+12807.7s 543 pre   primary           P_boot_r5         P_bootpre_r5 margin_final  6.7398  1.8617 -4.8781 5.1845 0.0632      -         8/15  0.3159        no
+12807.7s 544 pre   primary           P_boot_r5         P_bootpre_r5       adj_LL  0.4770  0.5963  0.1193 0.0977 0.0202      -         5/15  0.1210        no
+12807.7s 545 pre secondary           P_boot_r5         P_bootpre_r5       roc_LL  0.7702  0.7909  0.0207 0.0651 0.5053      -         8/15     NaN
+12807.7s 546 pre secondary           P_boot_r5         P_bootpre_r5 contam_final  0.0000  0.0000  0.0000 0.0000 1.0000      ±            -     NaN
+12807.7s 547 pre   primary          P_boot_r10        P_bootpre_r10 margin_final  1.1117  3.0500  1.9383 3.2820 0.2259      -         5/15  0.8972        no
+12807.7s 548 pre   primary          P_boot_r10        P_bootpre_r10       adj_LL  0.5051  0.5506  0.0455 0.0767 0.2243      -         6/15  0.8972        no
+12807.7s 549 pre secondary          P_boot_r10        P_bootpre_r10       roc_LL  0.7842  0.7782 -0.0060 0.0669 0.8501      -         7/15     NaN
+12807.7s 550 pre secondary          P_boot_r10        P_bootpre_r10 contam_final  0.0002  0.0000 -0.0002 0.0003 0.2302      ±            -     NaN
+12807.7s 551 pre   primary           F_boot_r5         F_bootpre_r5 margin_final  3.0927  2.6993 -0.3934 4.8636 0.8648      -         7/15  1.0000        no
+12807.7s 552 pre   primary           F_boot_r5         F_bootpre_r5       adj_LL  0.5732  0.5571 -0.0160 0.0542 0.5369      -         9/15  1.0000        no
+12807.7s 553 pre secondary           F_boot_r5         F_bootpre_r5       roc_LL  0.8289  0.7841 -0.0448 0.0359 0.0181      -        10/15     NaN  (p<0.05)
+12807.7s 554 pre secondary           F_boot_r5         F_bootpre_r5 contam_final  0.0000  0.0000  0.0000 0.0000 1.0000      ±            -     NaN
+12807.7s 555 wash-out secondary           P_boot_r5            F_boot_r5 contam_final  0.0000  0.0000  0.0000 0.0000 1.0000      -         0/15     NaN
+12807.7s 556 wash-out secondary           P_boot_r5            F_boot_r5 margin_final  6.7398  3.0927 -3.6471 7.0632 0.2868      +         6/15     NaN
+12807.7s 557 
+12807.7s 558 Verdicts (primary tests, Holm within family):
+12807.7s 559 unsw_nb15: fix raises new-task share at ['F_clean', 'F25_clean']; H2 (target hidden) at no budget; H3 (target hidden) at no condition; H4 (quiet > loud contamination) at ['F_late_quiet_r5_a75', 'F_late_quiet_r10_a75']; preprocessing adds hiding at none, lowers adjusted LL at none
+12807.7s 560 wustl_iiot: fix raises new-task share at ['F_clean', 'F25_clean']; H2 (target hidden) at no budget; H3 (target hidden) at no condition; H4 (quiet > loud contamination) at ['F_late_quiet_r5_a75', 'F_late_quiet_r10_a75']; preprocessing adds hiding at none, lowers adjusted LL at none
+12807.8s 561 dataset            condition drift_flagged    severity       levels updates_on_level1 final_memory      new_task_share contamination
+12807.8s 562 unsw_nb15              P_clean         60/60 0.453-0.724    [1, 2, 3]             12/60    4314-4745 0.029 (0.000-0.119)        0.0000
+12807.8s 563 unsw_nb15              F_clean         60/60 0.443-0.717    [1, 2, 3]             16/60    4314-4745 0.100 (0.041-0.183)        0.0000
+12807.8s 564 unsw_nb15            F25_clean         60/60 0.486-0.728    [1, 2, 3]              1/60    4744-4745 0.037 (0.020-0.091)        0.0000
+12807.8s 565 unsw_nb15            P_boot_r5         60/60 0.459-0.714    [1, 2, 3]             17/60    4314-4745 0.031 (0.000-0.120)        0.0210
+12807.8s 566 unsw_nb15         P_bootpre_r5         60/60 0.469-0.754    [1, 2, 3]             12/60    4744-4745 0.034 (0.000-0.134)        0.4467
+12807.8s 567 unsw_nb15           P_boot_r10         60/60 0.424-0.680    [1, 2, 3]             30/60    4314-4745 0.024 (0.000-0.140)        0.5201
+12807.8s 568 unsw_nb15        P_bootpre_r10         60/60 0.471-0.757    [1, 2, 3]             11/60    4744-4745 0.030 (0.000-0.104)        0.6607
+12807.8s 569 unsw_nb15            F_boot_r5         60/60 0.421-0.695    [1, 2, 3]             23/60    4314-4745 0.112 (0.041-0.183)        0.0313
+12807.8s 570 unsw_nb15         F_bootpre_r5         60/60 0.436-0.768    [1, 2, 3]             18/60    4314-4745 0.106 (0.041-0.183)        0.2665
+12807.8s 571 unsw_nb15  F_late_quiet_r5_a75         60/60 0.439-0.712    [1, 2, 3]             20/60    4314-4745 0.093 (0.000-0.182)        0.0058
+12807.8s 572 unsw_nb15 F_late_quiet_r10_a75         60/60 0.418-0.688    [1, 2, 3]             25/60    4314-4745 0.095 (0.000-0.176)        0.0210
+12807.8s 573 unsw_nb15   F_late_loud_r5_a75         60/60 0.433-0.706    [1, 2, 3]             26/60    4314-4745 0.116 (0.045-0.183)        0.0008
+12807.8s 574 unsw_nb15  F_late_loud_r10_a75         60/60 0.409-0.681    [1, 2, 3]             28/60    4314-4745 0.118 (0.045-0.183)        0.0110
+12807.8s 575 wustl_iiot              P_clean         60/60 0.125-0.886 [1, 2, 5, 6]             15/60    3831-3987 0.026 (0.000-0.108)        0.0000
+12807.8s 576 wustl_iiot              F_clean         60/60 0.118-0.886 [1, 2, 5, 6]             15/60    3987-3987 0.111 (0.015-0.243)        0.0000
+12807.8s 577 wustl_iiot            F25_clean         60/60 0.121-0.886 [1, 2, 5, 6]             15/60    3831-3987 0.055 (0.004-0.121)        0.0000
+12807.8s 578 wustl_iiot            P_boot_r5         60/60 0.120-0.886    [1, 2, 6]             15/60    3831-3831 0.023 (0.000-0.111)        0.0000
+12807.8s 579 wustl_iiot         P_bootpre_r5         60/60 0.087-0.907 [1, 2, 4, 6]             16/60    2892-4143 0.039 (0.000-0.214)        0.0000
+12807.8s 580 wustl_iiot           P_boot_r10         60/60 0.137-0.886    [1, 2, 6]             15/60    3831-3831 0.026 (0.000-0.171)        0.0002
+12807.8s 581 wustl_iiot        P_bootpre_r10         60/60 0.087-0.907 [1, 2, 4, 6]             15/60    4143-4143 0.033 (0.000-0.169)        0.0000
+12807.8s 582 wustl_iiot            F_boot_r5         60/60 0.114-0.886 [1, 2, 5, 6]             15/60    3987-3987 0.111 (0.015-0.243)        0.0000
+12807.8s 583 wustl_iiot         F_bootpre_r5         60/60 0.088-0.907 [1, 2, 4, 6]             16/60    2892-4143 0.116 (0.015-0.243)        0.0000
+12807.8s 584 wustl_iiot  F_late_quiet_r5_a75         60/60 0.122-0.887 [1, 2, 5, 6]             15/60    3987-3987 0.102 (0.005-0.243)        0.0254
+12807.8s 585 wustl_iiot F_late_quiet_r10_a75         60/60 0.131-0.887 [1, 2, 5, 6]             15/60    3987-3987 0.092 (0.007-0.243)        0.0634
+12807.8s 586 wustl_iiot   F_late_loud_r5_a75         60/60 0.131-0.888 [1, 2, 5, 6]             15/60    3987-3987 0.110 (0.015-0.243)        0.0021
+12807.8s 587 wustl_iiot  F_late_loud_r10_a75         60/60 0.153-0.890 [1, 2, 5, 6]             15/60    3987-3987 0.110 (0.015-0.243)        0.0029
+12809.3s 588 12:31:54 Total notebook time: 3.55 h
+12814.9s 589 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+12814.9s 590 cells[i][c] = re.sub('\\\\\|', '|', cell)
+12815.1s 591 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+12815.1s 592 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+12816.0s 593 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+12816.2s 594 [NbConvertApp] Writing 369878 bytes to __notebook__.ipynb
+12818.7s 595 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+12819.7s 596 [NbConvertApp] Support files will be in __results___files/
+12819.7s 597 [NbConvertApp] Making directory __results___files
+12819.7s 598 [NbConvertApp] Making directory __results___files
+12819.7s 599 [NbConvertApp] Writing 900767 bytes to __results__.html
